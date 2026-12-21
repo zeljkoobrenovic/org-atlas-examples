@@ -1,0 +1,81 @@
+.gitignore
+  s_27f68ae2964432::t_341a96aa3ff9bd 1-9
+AGENTS.md
+  s_27f68ae2964432::t_67ec97d8acc597 1-40
+README.md
+  s_27f68ae2964432::t_3dfaceb271e336 1-134
+_config/atlases/odido/atlas.json
+  s_27f68ae2964432::t_089baf1380fa22 1-16
+_config/atlases/odido/evidence/cloud-accounts.json
+  s_27f68ae2964432::t_d34d36b6284dbb 1-866
+_config/atlases/odido/evidence/datacentre-chargeback.json
+  s_27f68ae2964432::t_e30a7e47b27269 1-932
+_config/atlases/odido/evidence/incidents.json
+  s_27f68ae2964432::t_3dbab2eed49f28 1-1518
+_config/atlases/odido/evidence/organization.json
+  s_27f68ae2964432::t_465644fc8a85a8 1-829
+_config/atlases/odido/evidence/saas-subscriptions.json
+  s_27f68ae2964432::t_930865018de288 1-595
+_config/atlases/odido/evidence/source-code.json
+  s_27f68ae2964432::t_8c2d4f008c1629 1-1659
+_config/atlases/odido/links.json
+  s_27f68ae2964432::t_a5df29a1651f86 1-605
+_toolkit/atlas_model.py
+  s_cb09dcc15603d6::t_9a9782cb34602d 1-424
+_toolkit/templates/_script.html
+  s_27f68ae2964432::t_1f52c359d7d951 1-98
+_toolkit/templates/_style.html
+  s_27f68ae2964432::t_840504b95c5e39 1-85
+_toolkit/templates/evidence.html
+  s_27f68ae2964432::t_4703d830e3e869 1-189
+_toolkit/templates/hub.html
+  s_27f68ae2964432::t_4f891011b0a024 1-182
+_toolkit/templates/links.html
+  s_27f68ae2964432::t_aecb6f27100c1a 1-270
+docs/index.html
+  s_27f68ae2964432::t_c0a26a05105f0a 1-111
+docs/odido/atlas.js
+  s_27f68ae2964432::t_f77932588cfed8 1-2
+docs/odido/evidence/index.html
+  s_27f68ae2964432::t_c18ba45a52324e 1-372
+docs/odido/index.html
+  s_27f68ae2964432::t_6a39e23f75e0dd 1-365
+docs/odido/links/index.html
+  s_27f68ae2964432::t_15d7acddfdcaa1 1-453
+docs/odido/portfolio/index.html
+  s_27f68ae2964432::t_ceede29ad8ef03 1-245
+docs/odido/product/index.html
+  s_27f68ae2964432::t_d032360e02670d 1-245
+orgatlas.py
+  s_27f68ae2964432::t_adfe53053318db 1-138
+tools/synthetic-evidence/generate_odido_evidence.py
+  s_27f68ae2964432::t_b20389936c2c5c 1-253
+_toolkit/templates/catalog.html
+  s_27f68ae2964432::t_61bc7bf9fa5d56 1-26
+_toolkit/templates/frame.html
+  s_27f68ae2964432::t_6e9667e5b312b3 1-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7751e02a78db854c60d2be9f33af504cc91da468",
+  "prompts": {},
+  "sessions": {
+    "s_27f68ae2964432": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f2e474cc-5295-48c4-bf9d-2b3788009081",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zeljko Obrenovic <zeljkoobrenovic@yahoo.com>"
+    },
+    "s_cb09dcc15603d6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db195f7e-fd8a-4ae5-bf0f-b89581ee98f3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zeljko Obrenovic <zeljkoobrenovic@yahoo.com>"
+    }
+  }
+}
