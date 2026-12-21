@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>${atlas_name} atlas</title>
+    ${style}
+    <style>
+        /* The product and portfolio views are whole sites of their own; this page keeps the atlas
+           nav on top and shows the site underneath. The hash holds the site page (#start/index.html). */
+        html, body { height: 100%; }
+        body { display: flex; flex-direction: column; overflow: hidden; }
+        .frame-head { padding: 0 28px; background: var(--bg); flex: none; }
+        .frame-head .atlas-nav { max-width: none; }
+        iframe.view-frame { flex: 1 1 auto; width: 100%; border: 0; display: block; background: #fff; }
+    </style>
+</head>
+<body>
+<div class="frame-head"><div id="nav"></div></div>
+<iframe class="view-frame" id="frame" title="View"></iframe>
+<script src="${root}atlas.js"></script>
+${script}
+<script>
+    const VIEW = '${frame_view}';
+    const D = A.D, frame = document.getElementById('frame');
+    A.nav(VIEW);
+    const base = A.siteUrl(VIEW, '');
+    const baseAbs = new URL(base, location.href).href;
+    const START = 'start/index.html';
+    // Only site-relative pages: no scheme, no absolute path, no climbing out of the site.
+    const safe = page => page && !/^[a-z][a-z0-9+.-]*:|^\/|(^|\/)\.\.(\/|$)/i.test(page) ? page : START;
+    let current = null;
+
+    function setExtra(href) {
+        A.setText('nav_extra', `<a href="${A.esc(href)}" target="_top" title="Leave the atlas and open this page on its own">Open on its own ↗</a>`);
+    }
+    function show(page) {
+        page = safe(decodeURIComponent(page || ''));
+        if (page === current) return;
+        current = page;
+        frame.src = base + page;
+        setExtra(base + page);
+    }
+    frame.addEventListener('load', () => {
+        // Follow navigation inside the site so the address bar stays a deep link. Browsers block
+        // reading the frame's location on file://; the atlas then just keeps the first page.
+        try {
+            const href = frame.contentWindow.location.href;
+            document.title = (frame.contentDocument.title || A.VIEW[VIEW].title) + ' (' + D.atlas.name + ' atlas)';
+            setExtra(href);
+            if (href.startsWith(baseAbs)) {
+                current = href.slice(baseAbs.length);
+                history.replaceState(null, '', '#' + current);
+            }
+        } catch (error) { /* cross-origin frame: nothing to follow */ }
+    });
+    window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+    document.title = A.VIEW[VIEW].title + ' (' + D.atlas.name + ' atlas)';
+    show(location.hash.slice(1));
+</script>
+</body>
+</html>

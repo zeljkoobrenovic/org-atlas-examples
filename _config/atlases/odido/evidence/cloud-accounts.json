@@ -1,0 +1,866 @@
+{
+  "config": {
+    "generated_at": "2026-12-15T06:00:00Z",
+    "source": "synthetic: AWS Cost Explorer export by linked account",
+    "synthetic": true,
+    "note": "Synthetic evidence invented for the illustrative Odido architecture.",
+    "summary": {
+      "accounts": 24,
+      "latest_month": "2026-11"
+    }
+  },
+  "fragments": [
+    {
+      "id": "aws/odido-odido-web",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-odido-web",
+      "description": "AWS account for Odido.nl & Mijn Odido (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 7920.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 1.3,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-odido-web",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-odido-app",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-odido-app",
+      "description": "AWS account for Odido App (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 9640.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 3.5,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-odido-app",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-business-portal",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-business-portal",
+      "description": "AWS account for Odido Business Portal (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 9860.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 7.8,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-business-portal",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-dbss",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-dbss",
+      "description": "AWS account for Digital BSS (Customer, Catalog & Order) (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 92700.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 6.6,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-dbss",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-billing",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-billing",
+      "description": "AWS account for Convergent Billing (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 29820.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -4.6,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-billing",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-mediation",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-mediation",
+      "description": "AWS account for Usage Mediation (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 7110.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -2.3,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-mediation",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-serviceability",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-serviceability",
+      "description": "AWS account for Address Serviceability Hub (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2430.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -4.4,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-serviceability",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-device-catalog",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-device-catalog",
+      "description": "AWS account for Device Catalog & Stock (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2370.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 6.1,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-device-catalog",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-notification-hub",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-notification-hub",
+      "description": "AWS account for Customer Notification Hub (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2070.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 1.2,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-notification-hub",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-oss-inventory",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-oss-inventory",
+      "description": "AWS account for Service & Resource Inventory (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 41870.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 0.7,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-oss-inventory",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-orchestrator",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-orchestrator",
+      "description": "AWS account for Network Service Orchestrator (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 12320.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -5.0,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-orchestrator",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-wholesale-gateway",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-wholesale-gateway",
+      "description": "AWS account for Wholesale Access Gateway (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 4660.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 8.6,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-wholesale-gateway",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-data-platform",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-data-platform",
+      "description": "AWS account for Enterprise Data Platform (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 20180.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 4.6,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-data-platform",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-mdm",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-mdm",
+      "description": "AWS account for Customer & Product MDM (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 8290.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -3.8,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-mdm",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-ml-platform",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-ml-platform",
+      "description": "AWS account for ML & GenAI Platform (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 14080.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -0.5,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-ml-platform",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-ciam",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-ciam",
+      "description": "AWS account for Customer Identity (CIAM) (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 4980.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 0.3,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-ciam",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-campaign-legacy-export",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-campaign-legacy-export",
+      "description": "Nightly campaign exports from the legacy campaign manager.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 9840,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 18.4,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-campaign-legacy",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-ben-simpel-analytics",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-ben-simpel-analytics",
+      "description": "Analytics side-car of the value-brand BSS.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 6420,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 4.0,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-value-bss",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/odido-sandbox-data-science",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-sandbox-data-science",
+      "description": "No owner tag; not linked to any modelled application or product.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 7310,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 5.3,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost",
+        "untagged"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "aws/odido-hackathon-2025",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-hackathon-2025",
+      "description": "No owner tag; not linked to any modelled application or product.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 1980,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 0.5,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost",
+        "untagged"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "aws/t2-migration-staging",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "t2-migration-staging",
+      "description": "No owner tag; not linked to any modelled application or product.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 12650,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 0.3,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost",
+        "untagged"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "aws/marketing-microsites",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "marketing-microsites",
+      "description": "No owner tag; not linked to any modelled application or product.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 3240,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 0.6,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost",
+        "untagged"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "aws/odido-poc-genai",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "odido-poc-genai",
+      "description": "No owner tag; not linked to any modelled application or product.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 5870,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 1.7,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost",
+        "untagged"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "aws/legacy-billing-export",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "legacy-billing-export",
+      "description": "No owner tag; not linked to any modelled application or product.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2410,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 3.5,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost",
+        "untagged"
+      ],
+      "subjects": []
+    }
+  ]
+}

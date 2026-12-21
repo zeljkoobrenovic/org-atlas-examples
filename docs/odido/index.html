@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Odido atlas</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Ubuntu:400,500,700&display=swap">
+<style>
+    :root {
+        --bg: #ffffff; --panel: #ffffff; --surface: #f8fafc; --surface-muted: #eef2f7;
+        --ink: #1f2430; --ink-soft: #5b6472; --muted: #6b7280; --line: #e5e7eb; --line-strong: #d1d5db;
+        --accent: #2563eb; --accent-ink: #1d4ed8; --accent-soft: #eff4ff; --accent-line: #c9dbff; --highlight: #dbeafe;
+        --radius: 14px; --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 6px 18px rgba(16, 24, 40, .06);
+        --shadow-hover: 0 2px 6px rgba(16, 24, 40, .08), 0 14px 30px rgba(16, 24, 40, .12);
+        --product: #7c3aed; --product-soft: #f5f3ff; --product-line: #ddd6fe;
+        --portfolio: #1d4ed8; --portfolio-soft: #eff6ff; --portfolio-line: #bfdbfe;
+        --links: #0f766e; --links-soft: #f0fdfa; --links-line: #99f6e4;
+        --evidence: #b45309; --evidence-soft: #fffbeb; --evidence-line: #fde68a;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: Ubuntu, Optima, Segoe, 'Segoe UI', Candara, Calibri, Arial, sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; color: inherit; }
+    .page { max-width: 1480px; margin: 0 auto; padding: 0 28px 40px; }
+    .muted { color: var(--muted); }
+    .small { font-size: 12.5px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+
+    /* ---------- top navigation ---------- */
+    .atlas-nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .atlas-nav .brand { display: flex; align-items: center; gap: 8px; font-weight: 500; margin-right: 14px; }
+    .atlas-nav .brand svg { width: 26px; height: 26px; }
+    .atlas-nav a.view { color: var(--muted); padding: 5px 11px; border-radius: 7px; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .atlas-nav a.view i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); display: inline-block; }
+    .atlas-nav a.view:hover { background: var(--surface); color: var(--ink); }
+    .atlas-nav a.view.active { background: var(--highlight); color: var(--accent-ink); font-weight: 600; }
+    .atlas-nav .nav-extra { margin-left: auto; font-size: 12.5px; color: var(--muted); }
+    .atlas-nav .nav-extra a:hover { color: var(--ink); }
+    .atlas-nav .sep { width: 1px; height: 20px; background: var(--line); margin: 0 6px; }
+
+    /* ---------- hero ---------- */
+    .hero { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 22px; align-items: start; padding: 26px 0 14px; }
+    .hero-icon svg, .hero-icon img { width: 92px; height: 92px; }
+    .badge { display: inline-block; font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); border: 1px dashed var(--line-strong); border-radius: 999px; padding: 1px 9px; }
+    .hero h1 { margin: 6px 0 4px; font-size: 48px; line-height: 1.08; font-weight: 400; }
+    .hero .subtitle { margin: 0; color: var(--muted); font-size: 18px; line-height: 1.45; max-width: 1000px; }
+    .stats { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .stat { font-size: 12.5px; color: var(--accent-ink); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 10px; }
+    .stat b { font-weight: 700; }
+    @media (max-width: 800px) { .hero { grid-template-columns: 56px minmax(0, 1fr); } .hero-icon svg { width: 56px; height: 56px; } .hero h1 { font-size: 32px; } }
+
+    /* ---------- tabs ---------- */
+    .tabs { display: flex; gap: 2px; border-bottom: 1px solid var(--line); margin: 8px 0 18px; flex-wrap: wrap; }
+    .tabs button { border: 0; background: none; padding: 10px 16px; color: var(--muted); font-weight: 500; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+    .tabs button.on { color: var(--accent-ink); border-bottom-color: var(--accent); }
+    .panel[hidden] { display: none; }
+
+    /* ---------- building blocks ---------- */
+    .section-title { margin: 26px 0 10px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); font-weight: 500; }
+    .lead { color: var(--ink-soft); font-size: 14.5px; line-height: 1.55; max-width: 1000px; margin: 0 0 14px; }
+    .card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 14px 16px; box-shadow: var(--shadow); }
+    .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(var(--min, 320px), 1fr)); }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 14px; }
+    .toolbar input[type="search"], .toolbar select { border: 1px solid var(--line-strong); border-radius: 8px; padding: 6px 10px; background: #fff; font-size: 13.5px; }
+    .toolbar input[type="search"] { min-width: 240px; }
+    .toolbar label { font-size: 13.5px; color: var(--ink-soft); display: inline-flex; gap: 6px; align-items: center; }
+    .segmented { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 8px; overflow: hidden; }
+    .segmented button { border: 0; background: #fff; padding: 6px 12px; font-size: 13px; cursor: pointer; color: var(--ink-soft); }
+    .segmented button + button { border-left: 1px solid var(--line-strong); }
+    .segmented button.on { background: var(--accent-soft); color: var(--accent-ink); font-weight: 500; }
+    .chip { display: inline-flex; align-items: center; gap: 5px; max-width: 100%; padding: 2px 9px 2px 7px; margin: 2px 3px 2px 0; border-radius: 999px; font-size: 12.5px; line-height: 1.35;
+        background: var(--soft); border: 1px solid var(--edge); color: var(--ink); }
+    .chip::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--c); flex: none; }
+    .chip.product { --c: var(--product); --soft: var(--product-soft); --edge: var(--product-line); }
+    .chip.portfolio { --c: var(--portfolio); --soft: var(--portfolio-soft); --edge: var(--portfolio-line); }
+    a.chip:hover { border-color: var(--c); }
+    .pill { display: inline-block; font-size: 11px; line-height: 1.5; border-radius: 999px; padding: 0 7px; margin: 0 3px 0 0; border: 1px solid color-mix(in srgb, var(--pill) 35%, transparent);
+        background: color-mix(in srgb, var(--pill) 10%, white); color: color-mix(in srgb, var(--pill) 80%, black); white-space: nowrap; }
+    .sev { display: inline-block; font-size: 10.5px; border-radius: 999px; padding: 1px 8px; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; }
+    .sev.high { background: #fde2e1; color: #991b1b; }
+    .sev.medium { background: #fdf0d5; color: #92400e; }
+    .sev.low { background: #e8eef6; color: #334155; }
+    table.data { width: 100%; border-collapse: collapse; font-size: 13.5px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+    table.data th { text-align: left; font-weight: 500; color: var(--ink-soft); background: var(--surface); padding: 9px 10px; border-bottom: 1px solid var(--line); font-size: 12.5px; }
+    table.data td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    table.data tr:last-child td { border-bottom: 0; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .empty-note { color: var(--muted); font-size: 13.5px; padding: 14px; border: 1px dashed var(--line-strong); border-radius: 10px; }
+    .note-box { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; border-radius: 10px; padding: 8px 12px; font-size: 13px; margin: 0 0 14px; }
+    .footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); line-height: 1.5; }
+</style>
+
+    <style>
+        .intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 560px); gap: 34px; align-items: center; padding: 30px 0 10px; }
+        @media (max-width: 1100px) { .intro { grid-template-columns: 1fr; } }
+        .intro .badge { margin-bottom: 8px; }
+        .intro h1 { margin: 6px 0 8px; font-size: 56px; line-height: 1.04; font-weight: 400; }
+        .intro p { color: var(--muted); font-size: 18px; line-height: 1.5; margin: 0; }
+        .diagram svg { width: 100%; height: auto; display: block; }
+        .diagram a:hover rect.box { stroke-width: 2.5; }
+        .diagram text { font-family: Ubuntu, Arial, sans-serif; }
+        .views { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
+        @media (max-width: 950px) { .views { grid-template-columns: 1fr; } }
+        .view-card { display: grid; grid-template-rows: 230px auto; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: #fff; box-shadow: var(--shadow);
+            transition: box-shadow .15s ease, transform .15s ease; border-top: 6px solid var(--c); }
+        .view-card:hover, .view-card:focus-visible { box-shadow: var(--shadow-hover); transform: translateY(-2px); outline: none; }
+        .view-card .preview { background: var(--soft); display: flex; align-items: center; justify-content: center; overflow: hidden; border-bottom: 1px solid var(--line); }
+        .view-card .preview img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; filter: saturate(.85); transition: filter .2s ease; }
+        .view-card:hover .preview img { filter: none; }
+        .view-card .preview svg { width: 100%; height: 100%; }
+        .view-card .body { padding: 16px 20px 18px; display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 14px; }
+        .view-card .body > svg { width: 54px; height: 54px; }
+        .view-card .kicker { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--c); font-weight: 500; }
+        .view-card h2 { margin: 2px 0 2px; font-size: 26px; font-weight: 500; }
+        .view-card .q { margin: 0 0 8px; font-style: italic; color: var(--ink-soft); font-size: 14.5px; }
+        .view-card .desc { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+        .view-card .counts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+        .view-card .counts span { font-size: 12px; border-radius: 999px; padding: 2px 10px; background: var(--soft); border: 1px solid var(--edge); color: var(--ink); }
+        .view-card .counts b { font-weight: 700; }
+        .view-card .open { margin-top: 12px; font-size: 14px; color: var(--c); font-weight: 500; }
+        .v-product { --c: var(--product); --soft: var(--product-soft); --edge: var(--product-line); }
+        .v-portfolio { --c: var(--portfolio); --soft: var(--portfolio-soft); --edge: var(--portfolio-line); }
+        .v-links { --c: var(--links); --soft: var(--links-soft); --edge: var(--links-line); }
+        .v-evidence { --c: var(--evidence); --soft: var(--evidence-soft); --edge: var(--evidence-line); }
+        .headlines { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+        @media (max-width: 950px) { .headlines { grid-template-columns: 1fr; } }
+        .headline { border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; background: #fff; }
+        .headline h3 { margin: 6px 0 4px; font-size: 15px; font-weight: 500; }
+        .headline p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.45; }
+    </style>
+</head>
+<body>
+<div class="page">
+    <div id="nav"></div>
+    <section class="intro">
+        <div>
+            <span class="badge">Organisation atlas</span>
+            <h1 id="title"></h1>
+            <p id="description"></p>
+            <div class="stats" id="stats"></div>
+        </div>
+        <div class="diagram" id="diagram"></div>
+    </section>
+    <div class="section-title">Four views</div>
+    <div class="views" id="views"></div>
+    <div class="section-title">Where the views disagree most</div>
+    <div class="headlines" id="headlines"></div>
+    <div id="footer"></div>
+</div>
+<script src="atlas.js"></script>
+<script>
+    /* Shared atlas helpers. Reads window.ORG_ATLAS (atlas.js). ROOT is the path from this
+       page to the atlas folder; the two views are linked through D.sites. */
+    const A = (() => {
+        const D = window.ORG_ATLAS;
+        const ROOT = '';
+        const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[ch]));
+        const KEYS = {product: 'products', brick: 'bricks', data: 'dataAssets', customer: 'customers'};
+        const LABEL = {product: 'Product', brick: 'Product brick', data: 'Data asset', customer: 'Customer'};
+        const productIndex = {};
+        Object.entries(KEYS).forEach(([kind, key]) => (D.product[key] || []).forEach(item => productIndex[kind + '/' + item.id] = {...item, kind}));
+        const P = D.portfolio.elements;
+        const ofType = type => Object.values(P).filter(e => e.type === type);
+        const productItem = (kind, id) => productIndex[kind + '/' + id];
+        /* siteUrl points straight into a site; viewUrl shows that page under the atlas nav (product/ or portfolio/ frame page). */
+        const siteUrl = (view, page) => ROOT + D.sites[view] + page;
+        const viewUrl = (view, page = 'start/index.html') => ROOT + view + '/index.html#' + page;
+        const productUrl = (kind, id) => productItem(kind, id) ? viewUrl('product', productItem(kind, id).page) : '';
+        const portfolioUrl = id => P[id] ? viewUrl('portfolio', P[id].page) : '';
+
+        function chip(ref, label) {
+            const [namespace, rest] = String(ref).split(':');
+            if (namespace === 'product') {
+                const [kind, id] = rest.split('/');
+                const item = productItem(kind, id);
+                const text = esc(label || (item ? item.name : id));
+                const title = esc((LABEL[kind] || kind) + ' in the product view');
+                return item ? `<a class="chip product" href="${productUrl(kind, id)}" title="${title}">${text}</a>` : `<span class="chip product">${text}</span>`;
+            }
+            const element = P[rest];
+            const text = esc(label || (element ? element.name : rest));
+            const title = esc((element ? D.portfolio.typeNames[element.type] : 'Element') + ' in the portfolio view');
+            return element ? `<a class="chip portfolio" href="${portfolioUrl(rest)}" title="${title}">${text}</a>` : `<span class="chip portfolio">${text}</span>`;
+        }
+        const pc = id => chip('portfolio:' + id);
+        const COLORS = {
+            time: {invest: '#16a34a', tolerate: '#d97706', migrate: '#2563eb', eliminate: '#dc2626'},
+            status: {invest: '#16a34a', sustaining: '#2563eb', divest: '#dc2626'},
+            lifecycle: {planned: '#7c3aed', active: '#16a34a', 'phasing-out': '#d97706', retired: '#9ca3af'},
+            confidence: {high: '#16a34a', medium: '#d97706', low: '#dc2626'},
+        };
+        const pill = (vocab, value) => value ? `<span class="pill" style="--pill:${(COLORS[vocab] || {})[value] || '#64748b'}">${esc(value)}</span>` : '';
+        const money = value => 'EUR ' + Math.round(value || 0).toLocaleString('en-US');
+        const compact = value => value >= 1e6 ? (value / 1e6).toFixed(1) + 'M' : value >= 1e3 ? Math.round(value / 1e3) + 'k' : String(Math.round(value || 0));
+        const observed = id => D.reconciliation.observed[id] || null;
+        const setText = (id, html) => { const node = document.getElementById(id); if (node) node.innerHTML = html; };
+
+        const ICONS = {
+            atlas: '<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.6 3.9 5.8 3.9 9.5s-1.3 6.9-3.9 9.5M12 2.5C9.4 5.1 8.1 8.3 8.1 12s1.3 6.9 3.9 9.5"/>',
+            product: '<path d="M12 2.8l8 4.4v9.6l-8 4.4-8-4.4V7.2z"/><path d="M4 7.2l8 4.4 8-4.4M12 11.6v9.6"/>',
+            portfolio: '<rect x="3" y="3.5" width="7.5" height="7.5" rx="1.2"/><rect x="13.5" y="3.5" width="7.5" height="7.5" rx="1.2"/><rect x="3" y="13" width="7.5" height="7.5" rx="1.2"/><rect x="13.5" y="13" width="7.5" height="7.5" rx="1.2"/>',
+            links: '<circle cx="5" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="19" cy="18" r="2.2"/><circle cx="12" cy="12" r="2.2"/><path d="M7 7l3.3 3.6M7 17l3.3-3.6M17 7l-3.3 3.6M17 17l-3.3-3.6"/>',
+            evidence: '<path d="M4 20V10M9.3 20V4M14.6 20v-7M20 20V7"/><path d="M2.5 20.5h19"/>',
+        };
+        const icon = (name, color = '#111827', width = 1.5) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg>`;
+        const VIEW = {
+            product: {title: 'Product view', color: 'var(--product)', hex: '#7c3aed'},
+            portfolio: {title: 'Portfolio view', color: 'var(--portfolio)', hex: '#1d4ed8'},
+            links: {title: 'Links', color: 'var(--links)', hex: '#0f766e'},
+            evidence: {title: 'Evidence', color: 'var(--evidence)', hex: '#b45309'},
+        };
+
+        function nav(active) {
+            const item = (view, href) => `<a class="view${view === active ? ' active' : ''}" href="${href}" style="--c:${VIEW[view].color}"><i></i>${VIEW[view].title}</a>`;
+            setText('nav', `<nav class="atlas-nav" aria-label="Atlas views"><a class="brand" href="${ROOT}index.html">${icon('atlas')}<span>${esc(D.atlas.name)} atlas</span></a>` +
+                `<a class="view${active === 'home' ? ' active' : ''}" href="${ROOT}index.html">Home</a><span class="sep"></span>` +
+                item('product', viewUrl('product')) + item('portfolio', viewUrl('portfolio')) +
+                item('links', ROOT + 'links/index.html') + item('evidence', ROOT + 'evidence/index.html') +
+                '<span class="nav-extra" id="nav_extra"></span></nav>');
+        }
+        function hero({view, badge, title, subtitle, stats}) {
+            setText('hero', `<div class="hero-icon">${icon(view, VIEW[view] ? VIEW[view].hex : '#111827')}</div><div><span class="badge">${esc(badge)}</span>` +
+                `<h1>${esc(title)}</h1><p class="subtitle">${esc(subtitle)}</p>` +
+                `<div class="stats">${(stats || []).map(([v, l]) => `<span class="stat"><b>${esc(v)}</b> ${esc(l)}</span>`).join('')}</div></div>`);
+        }
+        function tabs(containerId, initial) {
+            const bar = document.getElementById(containerId);
+            const buttons = [...bar.querySelectorAll('button[data-tab]')];
+            function open(name, push = true) {
+                if (!buttons.some(b => b.dataset.tab === name)) name = buttons[0].dataset.tab;
+                buttons.forEach(b => {
+                    b.classList.toggle('on', b.dataset.tab === name);
+                    document.getElementById('panel_' + b.dataset.tab).hidden = b.dataset.tab !== name;
+                });
+                if (push) history.replaceState(null, '', '#' + name);
+                window.dispatchEvent(new CustomEvent('atlas-tab', {detail: name}));
+            }
+            bar.addEventListener('click', event => { const b = event.target.closest('button[data-tab]'); if (b) open(b.dataset.tab); });
+            window.addEventListener('hashchange', () => open(location.hash.slice(1), false));
+            open(location.hash.slice(1) || initial, false);
+            return open;
+        }
+        const footer = () => setText('footer', `<div class="footer">${esc(D.atlas.disclaimer || '')}<br>Product view: ${esc(D.product.name)} (Productscape). Portfolio view: ${esc(D.portfolio.name)} (ea-factory). Built with orgatlas.py.</div>`);
+
+        return {D, ROOT, P, esc, ofType, productItem, productUrl, portfolioUrl, siteUrl, viewUrl, chip, pc, pill, money, compact, observed,
+            setText, icon, VIEW, nav, hero, tabs, footer, LABEL};
+    })();
+</script>
+
+<script>
+    const D = A.D, R = D.reconciliation;
+    A.nav('home');
+    document.title = D.atlas.title || D.atlas.name + ' atlas';
+    A.setText('title', A.esc(D.atlas.name));
+    A.setText('description', A.esc(D.atlas.description));
+    const linkCount = Object.values(D.links).reduce((n, list) => n + list.length, 0);
+    const high = R.findings.filter(f => f.severity === 'high').length;
+    A.setText('stats', [[D.product.products.length, 'products'], [A.ofType('application').length, 'applications'], [linkCount, 'links'],
+        [D.evidence.fragments.length, 'evidence records'], [high, 'high findings']].map(([v, l]) => `<span class="stat"><b>${v}</b> ${l}</span>`).join(''));
+
+    // ---------- how the views fit together ----------
+    (function diagram() {
+        const box = (view, x, y, w, h, href, lines) => {
+            const v = A.VIEW[view];
+            return `<a href="${href}"><title>${v.title}</title><rect class="box" x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="#fff" stroke="${v.hex}" stroke-width="1.6"/>` +
+                `<g transform="translate(${x + 14},${y + 14}) scale(1.25)">${A.icon(view, v.hex).replace('<svg ', '<svg width="24" height="24" ')}</g>` +
+                `<text x="${x + 52}" y="${y + 33}" font-size="17" font-weight="500" fill="#111827">${v.title}</text>` +
+                lines.map((line, i) => `<text x="${x + 16}" y="${y + 62 + i * 18}" font-size="12.5" fill="#6b7280">${A.esc(line)}</text>`).join('') + '</a>';
+        };
+        const arrow = (x1, y1, x2, y2, color, label, dashed) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="1.6" marker-end="url(#ah)" marker-start="url(#ah)"${dashed ? ' stroke-dasharray="4 4"' : ''}/>` +
+            (label ? `<text x="${(x1 + x2) / 2}" y="${(y1 + y2) / 2 - 6}" font-size="11" fill="#6b7280" text-anchor="middle">${label}</text>` : '');
+        const capsLinked = new Set(D.links.brickLinks.flatMap(l => l.capabilityIds || [])).size;
+        A.setText('diagram', `<svg viewBox="0 0 560 360" role="img" aria-label="Product view and portfolio view, joined by links and checked by evidence">` +
+            '<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>' +
+            box('product', 4, 10, 200, 128, A.viewUrl('product'), ['product-centric', `${D.product.products.length} products · ${D.product.bricks.length} bricks`, `${D.product.customers.length} customer types`]) +
+            box('portfolio', 356, 10, 200, 128, A.viewUrl('portfolio'), ['portfolio-centric', `${A.ofType('capability').length} capabilities`, `${A.ofType('application').length} applications`]) +
+            box('links', 205, 158, 150, 74, 'links/index.html', [`${D.links.brickLinks.length} bricks → ${capsLinked} caps`]) +
+            box('evidence', 130, 262, 300, 92, 'evidence/index.html', [`${D.evidence.fragments.length} records · ${D.evidence.sources.length} sources`, `${R.findings.length} findings`]) +
+            arrow(206, 74, 352, 74, '#94a3b8', 'linked through', true) +
+            arrow(150, 142, 214, 176, '#94a3b8') + arrow(410, 142, 346, 176, '#94a3b8') +
+            `<line x1="180" y1="258" x2="104" y2="142" stroke="#b45309" stroke-width="1.4" stroke-dasharray="3 4" marker-end="url(#ah)"/>` +
+            `<line x1="380" y1="258" x2="456" y2="142" stroke="#b45309" stroke-width="1.4" stroke-dasharray="3 4" marker-end="url(#ah)"/>` +
+            `<text x="96" y="214" font-size="11" fill="#b45309" text-anchor="middle">checks</text><text x="464" y="214" font-size="11" fill="#b45309" text-anchor="middle">checks</text>` +
+            '</svg>');
+    })();
+
+    // ---------- the four view cards ----------
+    function linksPreview() {
+        const bricks = D.product.bricks.map(b => b.id);
+        const caps = [...new Set(D.links.brickLinks.flatMap(l => l.capabilityIds || []))];
+        const apps = [...new Set(D.links.brickLinks.flatMap(l => l.applicationIds || []))];
+        const W = 640, H = 230, col = [110, 320, 530];
+        const y = (i, n) => 22 + i * ((H - 44) / Math.max(1, n - 1));
+        let s = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" aria-hidden="true">`;
+        D.links.brickLinks.forEach(l => {
+            const by = y(bricks.indexOf(l.brickId), bricks.length);
+            (l.capabilityIds || []).forEach(c => {
+                const cy = y(caps.indexOf(c), caps.length);
+                s += `<path d="M${col[0]} ${by} C ${col[0] + 100} ${by}, ${col[1] - 100} ${cy}, ${col[1]} ${cy}" fill="none" stroke="#7c3aed" stroke-opacity=".28"/>`;
+                (l.applicationIds || []).forEach(a => {
+                    const ay = y(apps.indexOf(a), apps.length);
+                    s += `<path d="M${col[1]} ${cy} C ${col[1] + 100} ${cy}, ${col[2] - 100} ${ay}, ${col[2]} ${ay}" fill="none" stroke="#1d4ed8" stroke-opacity=".16"/>`;
+                });
+            });
+        });
+        [[bricks, '#7c3aed'], [caps, '#0f766e'], [apps, '#1d4ed8']].forEach(([list, color], k) => list.forEach((_, i) =>
+            s += `<circle cx="${col[k]}" cy="${y(i, list.length)}" r="3.6" fill="${color}"/>`));
+        ['bricks', 'capabilities', 'applications'].forEach((label, k) => s += `<text x="${col[k]}" y="14" font-size="11" text-anchor="middle" fill="#475569">${label}</text>`);
+        return s + '</svg>';
+    }
+    function evidencePreview() {
+        const bySource = D.evidence.sources.map(src => {
+            const frags = D.evidence.fragments.filter(f => f.source === src.file);
+            return {name: src.file.replace('.json', ''), n: frags.length, mapped: frags.filter(f => (f.subjects || []).length).length};
+        });
+        const max = Math.max(...bySource.map(s => s.n), 1);
+        const W = 640, H = 230, barH = 22, gap = 10, x0 = 170;
+        let s = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" aria-hidden="true">`;
+        bySource.forEach((src, i) => {
+            const yy = 20 + i * (barH + gap), w = (W - x0 - 60) * src.n / max, wm = (W - x0 - 60) * src.mapped / max;
+            s += `<text x="${x0 - 10}" y="${yy + 15}" font-size="12" text-anchor="end" fill="#475569">${A.esc(src.name)}</text>` +
+                `<rect x="${x0}" y="${yy}" width="${w}" height="${barH}" rx="5" fill="#fde68a"/><rect x="${x0}" y="${yy}" width="${wm}" height="${barH}" rx="5" fill="#d97706"/>` +
+                `<text x="${x0 + w + 8}" y="${yy + 15}" font-size="12" fill="#475569">${src.n}</text>`;
+        });
+        return s + '</svg>';
+    }
+    const coverage = R.coverage;
+    const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
+    const portfolioOnlyApps = A.ofType('application').filter(a => !D.links.brickLinks.some(l => (l.applicationIds || []).includes(a.id))).length;
+    const card = (view, href, preview, kicker, question, desc, counts, open) =>
+        `<a class="view-card v-${view}" href="${href}"><div class="preview">${preview}</div><div class="body">${A.icon(view, A.VIEW[view].hex, 1.3)}<div>` +
+        `<div class="kicker">${kicker}</div><h2>${A.VIEW[view].title}</h2><p class="q">${question}</p><p class="desc">${desc}</p>` +
+        `<div class="counts">${counts.map(([v, l]) => `<span><b>${v}</b> ${l}</span>`).join('')}</div><div class="open">${open} →</div></div></div></a>`;
+    const img = view => D.media[view] ? `<img src="${D.media[view]}" alt="">` : A.icon(view, A.VIEW[view].hex, 1);
+    A.setText('views', [
+        card('product', A.viewUrl('product'), img('product'), 'Product-centric', 'What do we build, for whom, and why?',
+            'Customers and their jobs, the products they buy, and the product bricks those products are assembled from: owned by product and stream teams and changed continuously.',
+            [[D.product.customers.length, 'customer types'], [D.product.products.length, 'products'], [D.product.bricks.length, 'bricks'], [D.product.dataAssets.length, 'data assets']],
+            'Open ' + A.esc(D.product.name) + ' in Productscape'),
+        card('portfolio', A.viewUrl('portfolio'), img('portfolio'), 'Portfolio-centric', 'What do we have, and how do we move it under control?',
+            'Capabilities, the application portfolio with TIME ratings, data, technology standards, plateaus and decisions: governed through lifecycle, standards and architecture boards.',
+            [[A.ofType('capability').length, 'capabilities'], [A.ofType('application').length, 'applications'], [A.ofType('technology').length, 'technologies'], [A.ofType('plateau').length, 'plateaus']],
+            'Open ' + A.esc(D.portfolio.name) + ' in the EA site'),
+        card('links', 'links/index.html', linksPreview(), 'Between the views', 'How do products map onto the portfolio?',
+            'Authored links from products and bricks to capabilities and applications, data assets to data entities, and customers to stakeholders, each with a confidence level. What has no link is managed in one view only.',
+            [[D.links.brickLinks.length, 'brick links'], [D.links.productLinks.length, 'product links'], [D.links.dataLinks.length, 'data links'], [portfolioOnlyApps, 'portfolio-only apps']],
+            'Open the links'),
+        card('evidence', 'evidence/index.html', evidencePreview(), 'Reality check', 'What actually runs, and do both views agree with it?',
+            'Observed cost, code activity, incidents, licences and head count, pointed at items in either view, and the findings where a view and the evidence disagree.',
+            [[D.evidence.fragments.length, 'records'], [pct(coverage.cost.mapped, coverage.cost.total) + '%', 'of cost explained'], [R.findings.length, 'findings'], [R.orphans.length, 'unmapped']],
+            'Open the evidence'),
+    ].join(''));
+
+    // ---------- headlines ----------
+    const kinds = {};
+    R.findings.forEach(f => (kinds[f.kind] = kinds[f.kind] || []).push(f));
+    const pick = R.findings.filter(f => f.severity === 'high').reduce((list, f) => list.some(x => x.kind === f.kind) ? list : [...list, f], []);
+    const fill = pick.length < 3 ? R.findings.filter(f => !pick.includes(f) && !pick.some(x => x.kind === f.kind)).slice(0, 3 - pick.length) : [];
+    A.setText('headlines', [...pick, ...fill].slice(0, 3).map(f => `<div class="headline"><span class="sev ${f.severity}">${f.severity}</span>` +
+        `<h3>${A.esc(f.title)}</h3><p>${A.chip(f.subject)} ${A.esc(f.detail)}</p>` +
+        `<p class="small" style="margin-top:8px"><a style="color:var(--evidence)" href="evidence/index.html#checks">${kinds[f.kind].length} finding${kinds[f.kind].length > 1 ? 's' : ''} of this kind →</a></p></div>`).join(''));
+    A.footer();
+</script>
+</body>
+</html>

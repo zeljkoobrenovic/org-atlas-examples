@@ -1,0 +1,98 @@
+<script>
+    /* Shared atlas helpers. Reads window.ORG_ATLAS (atlas.js). ROOT is the path from this
+       page to the atlas folder; the two views are linked through D.sites. */
+    const A = (() => {
+        const D = window.ORG_ATLAS;
+        const ROOT = '${root}';
+        const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[ch]));
+        const KEYS = {product: 'products', brick: 'bricks', data: 'dataAssets', customer: 'customers'};
+        const LABEL = {product: 'Product', brick: 'Product brick', data: 'Data asset', customer: 'Customer'};
+        const productIndex = {};
+        Object.entries(KEYS).forEach(([kind, key]) => (D.product[key] || []).forEach(item => productIndex[kind + '/' + item.id] = {...item, kind}));
+        const P = D.portfolio.elements;
+        const ofType = type => Object.values(P).filter(e => e.type === type);
+        const productItem = (kind, id) => productIndex[kind + '/' + id];
+        /* siteUrl points straight into a site; viewUrl shows that page under the atlas nav (product/ or portfolio/ frame page). */
+        const siteUrl = (view, page) => ROOT + D.sites[view] + page;
+        const viewUrl = (view, page = 'start/index.html') => ROOT + view + '/index.html#' + page;
+        const productUrl = (kind, id) => productItem(kind, id) ? viewUrl('product', productItem(kind, id).page) : '';
+        const portfolioUrl = id => P[id] ? viewUrl('portfolio', P[id].page) : '';
+
+        function chip(ref, label) {
+            const [namespace, rest] = String(ref).split(':');
+            if (namespace === 'product') {
+                const [kind, id] = rest.split('/');
+                const item = productItem(kind, id);
+                const text = esc(label || (item ? item.name : id));
+                const title = esc((LABEL[kind] || kind) + ' in the product view');
+                return item ? `<a class="chip product" href="${productUrl(kind, id)}" title="${title}">${text}</a>` : `<span class="chip product">${text}</span>`;
+            }
+            const element = P[rest];
+            const text = esc(label || (element ? element.name : rest));
+            const title = esc((element ? D.portfolio.typeNames[element.type] : 'Element') + ' in the portfolio view');
+            return element ? `<a class="chip portfolio" href="${portfolioUrl(rest)}" title="${title}">${text}</a>` : `<span class="chip portfolio">${text}</span>`;
+        }
+        const pc = id => chip('portfolio:' + id);
+        const COLORS = {
+            time: {invest: '#16a34a', tolerate: '#d97706', migrate: '#2563eb', eliminate: '#dc2626'},
+            status: {invest: '#16a34a', sustaining: '#2563eb', divest: '#dc2626'},
+            lifecycle: {planned: '#7c3aed', active: '#16a34a', 'phasing-out': '#d97706', retired: '#9ca3af'},
+            confidence: {high: '#16a34a', medium: '#d97706', low: '#dc2626'},
+        };
+        const pill = (vocab, value) => value ? `<span class="pill" style="--pill:${(COLORS[vocab] || {})[value] || '#64748b'}">${esc(value)}</span>` : '';
+        const money = value => 'EUR ' + Math.round(value || 0).toLocaleString('en-US');
+        const compact = value => value >= 1e6 ? (value / 1e6).toFixed(1) + 'M' : value >= 1e3 ? Math.round(value / 1e3) + 'k' : String(Math.round(value || 0));
+        const observed = id => D.reconciliation.observed[id] || null;
+        const setText = (id, html) => { const node = document.getElementById(id); if (node) node.innerHTML = html; };
+
+        const ICONS = {
+            atlas: '<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.6 3.9 5.8 3.9 9.5s-1.3 6.9-3.9 9.5M12 2.5C9.4 5.1 8.1 8.3 8.1 12s1.3 6.9 3.9 9.5"/>',
+            product: '<path d="M12 2.8l8 4.4v9.6l-8 4.4-8-4.4V7.2z"/><path d="M4 7.2l8 4.4 8-4.4M12 11.6v9.6"/>',
+            portfolio: '<rect x="3" y="3.5" width="7.5" height="7.5" rx="1.2"/><rect x="13.5" y="3.5" width="7.5" height="7.5" rx="1.2"/><rect x="3" y="13" width="7.5" height="7.5" rx="1.2"/><rect x="13.5" y="13" width="7.5" height="7.5" rx="1.2"/>',
+            links: '<circle cx="5" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="19" cy="18" r="2.2"/><circle cx="12" cy="12" r="2.2"/><path d="M7 7l3.3 3.6M7 17l3.3-3.6M17 7l-3.3 3.6M17 17l-3.3-3.6"/>',
+            evidence: '<path d="M4 20V10M9.3 20V4M14.6 20v-7M20 20V7"/><path d="M2.5 20.5h19"/>',
+        };
+        const icon = (name, color = '#111827', width = 1.5) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg>`;
+        const VIEW = {
+            product: {title: 'Product view', color: 'var(--product)', hex: '#7c3aed'},
+            portfolio: {title: 'Portfolio view', color: 'var(--portfolio)', hex: '#1d4ed8'},
+            links: {title: 'Links', color: 'var(--links)', hex: '#0f766e'},
+            evidence: {title: 'Evidence', color: 'var(--evidence)', hex: '#b45309'},
+        };
+
+        function nav(active) {
+            const item = (view, href) => `<a class="view${view === active ? ' active' : ''}" href="${href}" style="--c:${VIEW[view].color}"><i></i>${VIEW[view].title}</a>`;
+            setText('nav', `<nav class="atlas-nav" aria-label="Atlas views"><a class="brand" href="${ROOT}index.html">${icon('atlas')}<span>${esc(D.atlas.name)} atlas</span></a>` +
+                `<a class="view${active === 'home' ? ' active' : ''}" href="${ROOT}index.html">Home</a><span class="sep"></span>` +
+                item('product', viewUrl('product')) + item('portfolio', viewUrl('portfolio')) +
+                item('links', ROOT + 'links/index.html') + item('evidence', ROOT + 'evidence/index.html') +
+                '<span class="nav-extra" id="nav_extra"></span></nav>');
+        }
+        function hero({view, badge, title, subtitle, stats}) {
+            setText('hero', `<div class="hero-icon">${icon(view, VIEW[view] ? VIEW[view].hex : '#111827')}</div><div><span class="badge">${esc(badge)}</span>` +
+                `<h1>${esc(title)}</h1><p class="subtitle">${esc(subtitle)}</p>` +
+                `<div class="stats">${(stats || []).map(([v, l]) => `<span class="stat"><b>${esc(v)}</b> ${esc(l)}</span>`).join('')}</div></div>`);
+        }
+        function tabs(containerId, initial) {
+            const bar = document.getElementById(containerId);
+            const buttons = [...bar.querySelectorAll('button[data-tab]')];
+            function open(name, push = true) {
+                if (!buttons.some(b => b.dataset.tab === name)) name = buttons[0].dataset.tab;
+                buttons.forEach(b => {
+                    b.classList.toggle('on', b.dataset.tab === name);
+                    document.getElementById('panel_' + b.dataset.tab).hidden = b.dataset.tab !== name;
+                });
+                if (push) history.replaceState(null, '', '#' + name);
+                window.dispatchEvent(new CustomEvent('atlas-tab', {detail: name}));
+            }
+            bar.addEventListener('click', event => { const b = event.target.closest('button[data-tab]'); if (b) open(b.dataset.tab); });
+            window.addEventListener('hashchange', () => open(location.hash.slice(1), false));
+            open(location.hash.slice(1) || initial, false);
+            return open;
+        }
+        const footer = () => setText('footer', `<div class="footer">${esc(D.atlas.disclaimer || '')}<br>Product view: ${esc(D.product.name)} (Productscape). Portfolio view: ${esc(D.portfolio.name)} (ea-factory). Built with orgatlas.py.</div>`);
+
+        return {D, ROOT, P, esc, ofType, productItem, productUrl, portfolioUrl, siteUrl, viewUrl, chip, pc, pill, money, compact, observed,
+            setText, icon, VIEW, nav, hero, tabs, footer, LABEL};
+    })();
+</script>

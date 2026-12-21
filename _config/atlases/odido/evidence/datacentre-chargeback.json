@@ -1,0 +1,932 @@
+{
+  "config": {
+    "generated_at": "2026-12-15T06:00:00Z",
+    "source": "synthetic: IT finance chargeback ledger",
+    "synthetic": true,
+    "note": "Synthetic evidence invented for the illustrative Odido architecture.",
+    "summary": {
+      "applications": 25
+    }
+  },
+  "fragments": [
+    {
+      "id": "dc/value-web",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Ben & Simpel Web Shops",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 2480.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 128
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 19.6,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-value-web",
+        "portfolio:tech-weblogic",
+        "portfolio:tech-private-cloud"
+      ]
+    },
+    {
+      "id": "dc/sitecore",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Legacy Web CMS",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 3230.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 16
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 6.5,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-sitecore",
+        "portfolio:tech-sitecore",
+        "portfolio:tech-private-cloud"
+      ]
+    },
+    {
+      "id": "dc/retail-pos",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Retail Store POS & Sales Assist",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 1990.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 48
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 28.1,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-retail-pos",
+        "portfolio:tech-dc-onprem"
+      ]
+    },
+    {
+      "id": "dc/campaign-legacy",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Campaign Manager",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 4010.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 16
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 19.9,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-campaign-legacy",
+        "portfolio:tech-teradata",
+        "portfolio:tech-dc-onprem"
+      ]
+    },
+    {
+      "id": "dc/tmo-bss",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "T-Mobile Legacy BSS",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 62830.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 64
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 1.8,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-tmo-bss",
+        "portfolio:tech-oracle-db",
+        "portfolio:tech-weblogic"
+      ]
+    },
+    {
+      "id": "dc/tele2-bss",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Tele2 Legacy BSS",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 27230.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 256
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 2.8,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-tele2-bss",
+        "portfolio:tech-oracle-db",
+        "portfolio:tech-solaris"
+      ]
+    },
+    {
+      "id": "dc/fixed-bss",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Thuis Fixed BSS",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 9030.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 128
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 20.9,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-fixed-bss",
+        "portfolio:tech-oracle-db",
+        "portfolio:tech-weblogic"
+      ]
+    },
+    {
+      "id": "dc/value-bss",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Value Brands BSS",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 7180.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 64
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 11.6,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-value-bss",
+        "portfolio:tech-private-cloud"
+      ]
+    },
+    {
+      "id": "dc/ocs",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Online Charging System",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 19590.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 16
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 24.9,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-ocs",
+        "portfolio:tech-ericsson-charging",
+        "portfolio:tech-dc-onprem"
+      ]
+    },
+    {
+      "id": "dc/mediation",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Usage Mediation",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 9720.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 16
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 36.4,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-mediation",
+        "portfolio:tech-dc-onprem"
+      ]
+    },
+    {
+      "id": "dc/porting",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Number Porting Gateway",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 3230.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 32
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 27.1,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-porting",
+        "portfolio:tech-openshift"
+      ]
+    },
+    {
+      "id": "dc/esim",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "eSIM Entitlement Server",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 3680.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 64
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 17.7,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-esim",
+        "portfolio:tech-hsm"
+      ]
+    },
+    {
+      "id": "dc/sim-mgmt",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "SIM Inventory & Logistics",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 3340.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 16
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 39.4,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-sim-mgmt",
+        "portfolio:tech-oracle-db",
+        "portfolio:tech-dc-onprem"
+      ]
+    },
+    {
+      "id": "dc/collections",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Collections & Dunning",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 2150.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 16
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 39.7,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-collections",
+        "portfolio:tech-oracle-db",
+        "portfolio:tech-private-cloud"
+      ]
+    },
+    {
+      "id": "dc/revenue-assurance",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Revenue Assurance & Fraud Management",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 2280.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 16
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 27.0,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-revenue-assurance",
+        "portfolio:tech-oracle-db",
+        "portfolio:tech-private-cloud"
+      ]
+    },
+    {
+      "id": "dc/sap-ecc",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "SAP ECC Finance",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 6290.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 128
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 26.6,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-sap-ecc",
+        "portfolio:tech-sap-ecc",
+        "portfolio:tech-dc-onprem"
+      ]
+    },
+    {
+      "id": "dc/avaya",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Legacy Contact Centre",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 15710.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 64
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 23.1,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-avaya",
+        "portfolio:tech-avaya",
+        "portfolio:tech-dc-onprem"
+      ]
+    },
+    {
+      "id": "dc/oss-inventory",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Service & Resource Inventory",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 26380.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 256
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 29.7,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-oss-inventory",
+        "portfolio:tech-openshift"
+      ]
+    },
+    {
+      "id": "dc/legacy-inventory",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Legacy Network Inventory",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 2370.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 16
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 37.1,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-legacy-inventory",
+        "portfolio:tech-oracle-db",
+        "portfolio:tech-dc-onprem"
+      ]
+    },
+    {
+      "id": "dc/orchestrator",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Network Service Orchestrator",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 8700.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 32
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 34.1,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-orchestrator",
+        "portfolio:tech-nso",
+        "portfolio:tech-openshift"
+      ]
+    },
+    {
+      "id": "dc/netmgmt",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Network Element Management",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 24750.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 48
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 10.9,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-netmgmt",
+        "portfolio:tech-5g-core",
+        "portfolio:tech-dc-onprem"
+      ]
+    },
+    {
+      "id": "dc/acs",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "CPE Management",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 2870.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 96
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 30.7,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-acs",
+        "portfolio:tech-acs",
+        "portfolio:tech-openshift"
+      ]
+    },
+    {
+      "id": "dc/tv-platform",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "TV Platform & Entitlements",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 15770.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 128
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 25.9,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-tv-platform",
+        "portfolio:tech-private-cloud",
+        "portfolio:tech-oracle-db"
+      ]
+    },
+    {
+      "id": "dc/sdwan",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "SD-WAN & Cloud Connect Orchestrator",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 10650.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 32
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 14.5,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-sdwan",
+        "portfolio:tech-nso",
+        "portfolio:tech-openshift"
+      ]
+    },
+    {
+      "id": "dc/edw",
+      "type": "datacentre-chargeback",
+      "icon": "evidence-dc.png",
+      "title": "Legacy Enterprise Data Warehouse",
+      "description": "Monthly internal chargeback for data-centre and private-cloud capacity.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly chargeback",
+          "value": 3370.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "vcpu",
+          "label": "vCPU",
+          "value": 96
+        },
+        {
+          "key": "storageTb",
+          "label": "storage",
+          "value": 24.5,
+          "unit": "TB"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "datacentre",
+        "chargeback"
+      ],
+      "subjects": [
+        "portfolio:app-edw",
+        "portfolio:tech-teradata",
+        "portfolio:tech-dc-onprem"
+      ]
+    }
+  ]
+}

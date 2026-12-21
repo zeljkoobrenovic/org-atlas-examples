@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Evidence (${atlas_name} atlas)</title>
+    ${style}
+    <style>
+        .meters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 8px; }
+        @media (max-width: 950px) { .meters { grid-template-columns: 1fr; } }
+        .meter .lbl { display: flex; justify-content: space-between; font-size: 13.5px; color: var(--ink-soft); margin-bottom: 6px; }
+        .meter .bar { height: 10px; border-radius: 999px; background: var(--surface-muted); overflow: hidden; }
+        .meter .bar i { display: block; height: 100%; background: var(--evidence); border-radius: 999px; }
+        .kinds { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 16px; }
+        .kind { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; background: #fff; cursor: pointer; font-size: 13px; color: var(--ink-soft); }
+        .kind b { color: var(--ink); margin-right: 4px; }
+        .kind.on { background: var(--evidence-soft); border-color: var(--evidence-line); color: var(--ink); }
+        .finding { border-left: 4px solid var(--sev); }
+        .finding h3 { font-size: 16px; margin: 6px 0 4px; font-weight: 500; }
+        .finding p { margin: 0; font-size: 13.5px; color: var(--ink-soft); line-height: 1.45; }
+        .finding .meta { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+        .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+        .three > div { border-radius: 8px; padding: 6px 8px; font-size: 12.5px; background: var(--surface); border-top: 3px solid var(--c); }
+        .three h5 { margin: 0 0 4px; font-size: 10.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 500; }
+        .three .chip { white-space: normal; }
+        .ev { margin-top: 8px; font-size: 11.5px; color: var(--muted); }
+        .source h3 { margin: 0 0 2px; font-size: 17px; font-weight: 500; }
+        .source .what { font-size: 12.5px; color: var(--muted); margin-bottom: 10px; }
+        .source .figs { display: flex; flex-wrap: wrap; gap: 14px; }
+        .source .figs div b { display: block; font-size: 21px; font-weight: 500; }
+        .source .figs div span { font-size: 11.5px; color: var(--muted); }
+        .frag h3 { font-size: 15px; margin: 4px 0; font-weight: 500; word-break: break-word; }
+        .frag .facts { display: flex; flex-wrap: wrap; gap: 3px 12px; font-size: 12.5px; color: var(--ink-soft); margin: 6px 0; }
+        .frag .facts b { color: var(--ink); font-weight: 500; }
+        .frag.orphan { border-style: dashed; }
+    </style>
+</head>
+<body>
+<div class="page">
+    <div id="nav"></div>
+    <header class="hero" id="hero"></header>
+    <div id="synthetic"></div>
+    <div class="tabs" id="tabs">
+        <button data-tab="checks">Checks</button>
+        <button data-tab="sources">Sources</button>
+        <button data-tab="records">Records</button>
+        <button data-tab="unmapped">Unmapped</button>
+    </div>
+    <section class="panel" id="panel_checks">
+        <div class="meters" id="meters"></div>
+        <p class="lead">Rules compare each view's claims with the evidence (lifecycle, cost, standards, hosting, ownership, health, licences, footprint) and the two views with each other (product status against TIME ratings). Each finding is a question for an owner, not a verdict.</p>
+        <div class="toolbar"><div class="segmented" id="sev"></div><input type="search" id="fq" placeholder="Filter findings..."></div>
+        <div class="kinds" id="kinds"></div>
+        <div class="grid" style="--min: 460px" id="findings"></div>
+    </section>
+    <section class="panel" id="panel_sources" hidden>
+        <p class="lead">Where the evidence comes from. Collectors run outside the atlas; a build only reads what they wrote.</p>
+        <div class="grid" style="--min: 330px" id="sources"></div>
+    </section>
+    <section class="panel" id="panel_records" hidden>
+        <div class="toolbar"><div class="segmented" id="src"></div><input type="search" id="rq" placeholder="Filter records..."></div>
+        <div class="small muted" id="rcount" style="margin-bottom:10px"></div>
+        <div class="grid" style="--min: 330px" id="records"></div>
+    </section>
+    <section class="panel" id="panel_unmapped" hidden>
+        <p class="lead">Cost and code that point at nothing in either view: shadow IT, leftovers of past projects, or gaps in the models. Each one needs an owner, or a decision to stop it.</p>
+        <div id="unmapped"></div>
+    </section>
+    <div id="footer"></div>
+</div>
+<script src="${root}atlas.js"></script>
+${script}
+<script>
+    const D = A.D, R = D.reconciliation, E = D.evidence;
+    A.nav('evidence');
+    const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
+    A.hero({view: 'evidence', badge: 'Reality check', title: 'Evidence',
+        subtitle: 'What is observed (cost, code activity, incidents, licences, head count), pointed at items in the product view and the portfolio view, and where it contradicts them.',
+        stats: [[E.fragments.length, 'records'], [E.sources.length, 'sources'], [R.findings.length, 'findings'], [R.findings.filter(f => f.severity === 'high').length, 'high'], [R.orphans.length, 'unmapped']]});
+    if (E.sources.some(s => s.synthetic)) A.setText('synthetic', '<div class="note-box"><b>Synthetic evidence.</b> Every number on this page is invented for illustration.</div>');
+
+    // ---------- checks ----------
+    const C = R.coverage;
+    const meter = (label, mapped, total, fmt, what) => `<div class="card meter"><div class="lbl"><span>${label}</span><b>${pct(mapped, total)}%</b></div>` +
+        `<div class="bar"><i style="width:${pct(mapped, total)}%"></i></div><div class="small muted" style="margin-top:6px">${fmt(mapped)} of ${fmt(total)} ${what}</div></div>`;
+    A.setText('meters', meter('Run cost explained', C.cost.mapped, C.cost.total, A.money, 'a month points at a modelled application') +
+        meter('Code changes explained', C.commits.mapped, C.commits.total, v => v.toLocaleString('en-US'), 'commits (90 days) point at a modelled application') +
+        meter('Records linked', C.fragments.mapped, C.fragments.total, String, 'records point at something in either view'));
+    const KIND = {lifecycle: 'Retiring yet actively developed', cost: 'Cost rising on retiring systems', health: 'Unhealthy applications',
+        standards: 'Development on containment standards', hosting: 'Hosting differs from the model', ownership: 'Built by another unit',
+        alignment: 'Product and portfolio views disagree', licence: 'Low licence utilisation', footprint: 'No observed footprint', mapping: 'Links to review'};
+    const SEV = {high: '#dc2626', medium: '#d97706', low: '#94a3b8'};
+    const brickLinkFor = id => D.links.brickLinks.find(l => l.brickId === id) || {};
+    const bricksBehind = app => D.links.brickLinks.filter(l => (l.applicationIds || []).includes(app)).map(l => l.brickId);
+    function threeColumns(subject) {
+        const col = (view, title, body) => `<div style="--c:${A.VIEW[view].hex}"><h5>${title}</h5>${body}</div>`;
+        if (subject.startsWith('product:')) {
+            const id = subject.split('/')[1], link = brickLinkFor(id), item = A.productItem('brick', id) || {};
+            const apps = link.applicationIds || [];
+            const obs = apps.reduce((t, a) => { const o = A.observed(a) || {}; return {cost: t.cost + (o.monthlyCost || 0), commits: t.commits + (o.commits90d || 0)}; }, {cost: 0, commits: 0});
+            return `<div class="three">${col('product', 'Product view', A.chip(subject) + ' ' + A.pill('status', item.status))}` +
+                col('portfolio', 'Portfolio view', apps.map(a => A.pc(a) + A.pill('time', A.P[a].props.time)).join(' ')) +
+                col('evidence', 'Observed', `${A.compact(obs.cost)} / month · ${obs.commits} commits`) + '</div>';
+        }
+        const id = subject.split(':')[1], e = A.P[id] || {props: {}}, o = A.observed(id);
+        return `<div class="three">${col('product', 'Product view', bricksBehind(id).map(b => A.chip('product:brick/' + b)).join('') || '<span class="muted">behind no brick</span>')}` +
+            col('portfolio', 'Portfolio view', A.pc(id) + ' ' + A.pill('time', e.props.time) + A.pill('lifecycle', e.props.lifecycle)) +
+            col('evidence', 'Observed', o ? `${A.money(o.monthlyCost)} / month · ${o.commits90d} commits · ${o.p1Incidents90d} P1` : '<span class="muted">nothing</span>') + '</div>';
+    }
+    let severity = 'all', kind = '';
+    const counts = {};
+    R.findings.forEach(f => counts[f.kind] = (counts[f.kind] || 0) + 1);
+    A.setText('sev', ['all', 'high', 'medium', 'low'].map(s => `<button data-s="${s}" class="${s === severity ? 'on' : ''}">${s} ${s === 'all' ? R.findings.length : R.findings.filter(f => f.severity === s).length}</button>`).join(''));
+    const drawKinds = () => A.setText('kinds', Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<button class="kind${k === kind ? ' on' : ''}" data-k="${k}"><b>${n}</b>${A.esc(KIND[k] || k)}</button>`).join(''));
+    function drawFindings() {
+        const q = document.getElementById('fq').value.trim().toLowerCase();
+        A.setText('findings', R.findings.filter(f => (severity === 'all' || f.severity === severity) && (!kind || f.kind === kind) && (!q || JSON.stringify(f).toLowerCase().includes(q))).map(f =>
+            `<div class="card finding" style="--sev:${SEV[f.severity]}"><div class="meta"><span class="sev ${f.severity}">${f.severity}</span><span>${A.esc(KIND[f.kind] || f.kind)}</span></div>` +
+            `<h3>${A.esc(f.title)}</h3><p>${A.esc(f.detail)}</p>${threeColumns(f.subject)}` +
+            (f.evidence.length ? `<div class="ev">Evidence: ${f.evidence.map(id => `<code>${A.esc(id)}</code>`).join(' ')}</div>` : '') + '</div>').join('') ||
+            '<div class="empty-note">No findings match.</div>');
+    }
+    document.getElementById('sev').addEventListener('click', event => {
+        const b = event.target.closest('button'); if (!b) return;
+        severity = b.dataset.s;
+        document.querySelectorAll('#sev button').forEach(x => x.classList.toggle('on', x === b));
+        drawFindings();
+    });
+    document.getElementById('kinds').addEventListener('click', event => {
+        const b = event.target.closest('.kind'); if (!b) return;
+        kind = kind === b.dataset.k ? '' : b.dataset.k;
+        drawKinds(); drawFindings();
+    });
+    document.getElementById('fq').addEventListener('input', drawFindings);
+    drawKinds(); drawFindings();
+
+    // ---------- sources ----------
+    const factSum = (frags, key) => frags.reduce((t, f) => t + (((f.facts || []).find(x => x.key === key) || {}).value || 0), 0);
+    A.setText('sources', E.sources.map(src => {
+        const frags = E.fragments.filter(f => f.source === src.file);
+        const linked = frags.filter(f => (f.subjects || []).length).length;
+        const figs = [[frags.length, 'records'], [pct(linked, frags.length) + '%', 'linked to a view']];
+        const monthly = factSum(frags, 'monthlyCost') + factSum(frags, 'annualCost') / 12;
+        if (monthly) figs.push([A.compact(monthly), 'EUR / month']);
+        const commits = factSum(frags, 'commits90d');
+        if (commits) figs.push([commits.toLocaleString('en-US'), 'commits, 90 days']);
+        const p1 = factSum(frags, 'p1Incidents90d');
+        if (p1) figs.push([p1, 'P1 incidents, 90 days']);
+        const heads = factSum(frags, 'headcount');
+        if (heads) figs.push([heads.toLocaleString('en-US'), 'people (aggregated)']);
+        return `<div class="card source"><h3>${A.esc(src.file.replace('.json', ''))}</h3><div class="what">${A.esc(src.source || '')}${src.generated_at ? ' · ' + A.esc(src.generated_at.slice(0, 10)) : ''}</div>` +
+            `<div class="figs">${figs.map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join('')}</div>` +
+            `<p class="small" style="margin:10px 0 0"><a style="color:var(--evidence)" href="#records" data-src="${A.esc(src.file)}">Browse records →</a></p></div>`;
+    }).join(''));
+    document.getElementById('sources').addEventListener('click', event => {
+        const a = event.target.closest('a[data-src]'); if (!a) return;
+        source = a.dataset.src; drawSources(); drawRecords();
+    });
+
+    // ---------- records ----------
+    let source = 'all';
+    const drawSources = () => A.setText('src', ['all', ...E.sources.map(s => s.file)].map(f => `<button data-s="${A.esc(f)}" class="${f === source ? 'on' : ''}">${A.esc(f.replace('.json', ''))}</button>`).join(''));
+    const factHtml = f => (f.facts || []).map(x => `<span>${A.esc(x.label)} <b>${typeof x.value === 'number' ? (x.unit === 'EUR' ? A.money(x.value) : x.value.toLocaleString('en-US') + (x.unit ? ' ' + A.esc(x.unit) : '')) : A.esc(x.value)}</b></span>`).join('');
+    function drawRecords() {
+        const q = document.getElementById('rq').value.trim().toLowerCase();
+        const list = E.fragments.filter(f => (source === 'all' || f.source === source) && (!q || JSON.stringify(f).toLowerCase().includes(q)));
+        A.setText('rcount', `${list.length} records`);
+        A.setText('records', list.slice(0, 300).map(f => `<div class="card frag${(f.subjects || []).length ? '' : ' orphan'}"><div class="small muted">${A.esc(f.type)}</div>` +
+            `<h3>${A.esc(f.title)}</h3><div class="small">${A.esc(f.description || '')}</div><div class="facts">${factHtml(f)}</div>` +
+            `<div>${(f.subjects || []).map(ref => A.chip(ref)).join('') || '<span class="pill" style="--pill:#dc2626">points at nothing</span>'}</div></div>`).join(''));
+    }
+    document.getElementById('src').addEventListener('click', event => {
+        const b = event.target.closest('button'); if (!b) return;
+        source = b.dataset.s; drawSources(); drawRecords();
+    });
+    document.getElementById('rq').addEventListener('input', drawRecords);
+    drawSources(); drawRecords();
+
+    // ---------- unmapped ----------
+    A.setText('unmapped', R.orphans.length ? `<table class="data"><thead><tr><th>Record</th><th>Kind</th><th>Source</th><th class="num">Cost / month</th><th class="num">Commits (90 days)</th></tr></thead><tbody>` +
+        R.orphans.map(o => `<tr><td><b>${A.esc(o.title)}</b> <code>${A.esc(o.id)}</code></td><td>${A.esc(o.type)}</td><td>${A.esc(o.source.replace('.json', ''))}</td>` +
+            `<td class="num">${o.monthlyCost ? A.money(o.monthlyCost) : ''}</td><td class="num">${o.type.includes('source') ? o.commits90d : ''}</td></tr>`).join('') + '</tbody></table>'
+        : '<div class="empty-note">Every record points at something in a view.</div>');
+
+    A.tabs('tabs', 'checks');
+    A.footer();
+</script>
+</body>
+</html>

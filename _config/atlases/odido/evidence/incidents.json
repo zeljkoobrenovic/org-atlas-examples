@@ -1,0 +1,1518 @@
+{
+  "config": {
+    "generated_at": "2026-12-15T06:00:00Z",
+    "source": "synthetic: ServiceNow ITSM major-incident report",
+    "synthetic": true,
+    "note": "Synthetic evidence invented for the illustrative Odido architecture.",
+    "summary": {
+      "applications": 43
+    }
+  },
+  "fragments": [
+    {
+      "id": "itsm/odido-web",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Odido.nl & Mijn Odido",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 6,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 1.9,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-odido-web"
+      ]
+    },
+    {
+      "id": "itsm/odido-app",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Odido App",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 9.8,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-odido-app"
+      ]
+    },
+    {
+      "id": "itsm/value-web",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Ben & Simpel Web Shops",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 7,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 6.6,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-value-web"
+      ]
+    },
+    {
+      "id": "itsm/business-portal",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Odido Business Portal",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 2.5,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-business-portal"
+      ]
+    },
+    {
+      "id": "itsm/salesforce",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "B2B Sales Cloud",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 3,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 4.0,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-salesforce"
+      ]
+    },
+    {
+      "id": "itsm/retail-pos",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Retail Store POS & Sales Assist",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 2,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 7.4,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-retail-pos"
+      ]
+    },
+    {
+      "id": "itsm/dbss",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Digital BSS (Customer, Catalog & Order)",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 9,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 8.9,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-dbss"
+      ]
+    },
+    {
+      "id": "itsm/billing",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Convergent Billing",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 3,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 4.3,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-billing"
+      ]
+    },
+    {
+      "id": "itsm/tmo-bss",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "T-Mobile Legacy BSS",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 5,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 16,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 7.7,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-tmo-bss"
+      ]
+    },
+    {
+      "id": "itsm/tele2-bss",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Tele2 Legacy BSS",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 7.9,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-tele2-bss"
+      ]
+    },
+    {
+      "id": "itsm/fixed-bss",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Thuis Fixed BSS",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 6,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 6.5,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-fixed-bss"
+      ]
+    },
+    {
+      "id": "itsm/value-bss",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Value Brands BSS",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 2,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 3.2,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-value-bss"
+      ]
+    },
+    {
+      "id": "itsm/ocs",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Online Charging System",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 7,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 6.2,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-ocs"
+      ]
+    },
+    {
+      "id": "itsm/mediation",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Usage Mediation",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 6,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 13,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 12.9,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-mediation"
+      ]
+    },
+    {
+      "id": "itsm/serviceability",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Address Serviceability Hub",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 6,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 7.0,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-serviceability"
+      ]
+    },
+    {
+      "id": "itsm/porting",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Number Porting Gateway",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 2,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 7.2,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-porting"
+      ]
+    },
+    {
+      "id": "itsm/esim",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "eSIM Entitlement Server",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 3,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 2.4,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-esim"
+      ]
+    },
+    {
+      "id": "itsm/sim-mgmt",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "SIM Inventory & Logistics",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 5.7,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-sim-mgmt"
+      ]
+    },
+    {
+      "id": "itsm/payments",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Payment Hub",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 8,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 9.6,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-payments"
+      ]
+    },
+    {
+      "id": "itsm/collections",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Collections & Dunning",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 5,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 4.8,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-collections"
+      ]
+    },
+    {
+      "id": "itsm/sap-ecc",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "SAP ECC Finance",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 7.6,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-sap-ecc"
+      ]
+    },
+    {
+      "id": "itsm/servicenow-csm",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Customer Service Management",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 2,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 7,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 4.2,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-servicenow-csm"
+      ]
+    },
+    {
+      "id": "itsm/genesys",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Cloud Contact Centre",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 8.6,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-genesys"
+      ]
+    },
+    {
+      "id": "itsm/avaya",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Legacy Contact Centre",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 2,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 2.1,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-avaya"
+      ]
+    },
+    {
+      "id": "itsm/notification-hub",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Customer Notification Hub",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 5,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 4.8,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-notification-hub"
+      ]
+    },
+    {
+      "id": "itsm/field-service",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Field Service & Appointments",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 2,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 4.0,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-field-service"
+      ]
+    },
+    {
+      "id": "itsm/oss-inventory",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Service & Resource Inventory",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 3,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 3.5,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-oss-inventory"
+      ]
+    },
+    {
+      "id": "itsm/legacy-inventory",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Legacy Network Inventory",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 11,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 7.1,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-legacy-inventory"
+      ]
+    },
+    {
+      "id": "itsm/orchestrator",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Network Service Orchestrator",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 5,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 2.6,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-orchestrator"
+      ]
+    },
+    {
+      "id": "itsm/netmgmt",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Network Element Management",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 5,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 6.7,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-netmgmt"
+      ]
+    },
+    {
+      "id": "itsm/assurance",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Service Assurance & AIOps",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 4.0,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-assurance"
+      ]
+    },
+    {
+      "id": "itsm/wholesale-gateway",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Wholesale Access Gateway",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 8.8,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-wholesale-gateway"
+      ]
+    },
+    {
+      "id": "itsm/acs",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "CPE Management",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 6,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 1.7,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-acs"
+      ]
+    },
+    {
+      "id": "itsm/tv-platform",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "TV Platform & Entitlements",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 5,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 3.4,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-tv-platform"
+      ]
+    },
+    {
+      "id": "itsm/sdwan",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "SD-WAN & Cloud Connect Orchestrator",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 8,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 9.2,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-sdwan"
+      ]
+    },
+    {
+      "id": "itsm/uc",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Unified Communications Platform",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 6,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 5.6,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-uc"
+      ]
+    },
+    {
+      "id": "itsm/iot-platform",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "IoT Connectivity Management Platform",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 2,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 10,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 5.9,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-iot-platform"
+      ]
+    },
+    {
+      "id": "itsm/data-platform",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Enterprise Data Platform",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 2,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 9,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 8.1,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-data-platform"
+      ]
+    },
+    {
+      "id": "itsm/mdm",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Customer & Product MDM",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 8.4,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-mdm"
+      ]
+    },
+    {
+      "id": "itsm/consent",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Consent & Preference Centre",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 5,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 4.4,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-consent"
+      ]
+    },
+    {
+      "id": "itsm/ciam",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Customer Identity (CIAM)",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 9.8,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-ciam"
+      ]
+    },
+    {
+      "id": "itsm/iga",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Workforce Identity & Governance",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 5,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 2.0,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-iga"
+      ]
+    },
+    {
+      "id": "itsm/soc",
+      "type": "itsm-incidents",
+      "icon": "evidence-itsm.png",
+      "title": "Security Operations (SIEM/SOAR)",
+      "description": "Major incidents in the last 90 days.",
+      "facts": [
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "p2Incidents90d",
+          "label": "P2 incidents (90 days)",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "mttrHours",
+          "label": "mean time to restore",
+          "value": 9.9,
+          "unit": "h"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "itsm",
+        "incidents"
+      ],
+      "subjects": [
+        "portfolio:app-soc"
+      ]
+    }
+  ]
+}

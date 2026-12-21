@@ -1,0 +1,605 @@
+{
+  "description": "Authored links between the Odido product view (Productscape) and the Odido portfolio view (EA). Each link is a judgment from names and descriptions on both sides, with a confidence level.",
+  "brickLinks": [
+    {
+      "brickId": "elig",
+      "capabilityIds": [
+        "cap-serviceability"
+      ],
+      "applicationIds": [
+        "app-serviceability",
+        "app-wholesale-gateway"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "catl",
+      "capabilityIds": [
+        "cap-product-catalog",
+        "cap-pricing"
+      ],
+      "applicationIds": [
+        "app-dbss"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "ordr",
+      "capabilityIds": [
+        "cap-order-orchestration"
+      ],
+      "applicationIds": [
+        "app-dbss",
+        "app-orchestrator",
+        "app-tmo-bss",
+        "app-fixed-bss"
+      ],
+      "confidence": "medium",
+      "note": "Legacy BSS stacks still take orders for their bases until Transition 2."
+    },
+    {
+      "brickId": "iden",
+      "capabilityIds": [
+        "cap-identity"
+      ],
+      "applicationIds": [
+        "app-ciam"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "subs",
+      "capabilityIds": [
+        "cap-party-mgmt"
+      ],
+      "applicationIds": [
+        "app-dbss",
+        "app-tmo-bss",
+        "app-value-bss"
+      ],
+      "confidence": "medium",
+      "note": "Household entitlements are spread over three BSS stacks."
+    },
+    {
+      "brickId": "bill",
+      "capabilityIds": [
+        "cap-invoicing",
+        "cap-payments"
+      ],
+      "applicationIds": [
+        "app-billing",
+        "app-payments",
+        "app-collections",
+        "app-tele2-bss"
+      ],
+      "confidence": "medium",
+      "note": "The Tele2 base is billed from Tele2 BSS until Transition 1."
+    },
+    {
+      "brickId": "usag",
+      "capabilityIds": [
+        "cap-charging"
+      ],
+      "applicationIds": [
+        "app-ocs",
+        "app-mediation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "care",
+      "capabilityIds": [
+        "cap-case-mgmt",
+        "cap-knowledge"
+      ],
+      "applicationIds": [
+        "app-servicenow-csm",
+        "app-genesys",
+        "app-avaya",
+        "app-virtual-agent"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brickId": "comm",
+      "capabilityIds": [
+        "cap-notifications"
+      ],
+      "applicationIds": [
+        "app-notification-hub"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "trst",
+      "capabilityIds": [
+        "cap-consent"
+      ],
+      "applicationIds": [
+        "app-consent",
+        "app-ciam"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "insg",
+      "capabilityIds": [
+        "cap-data-analytics"
+      ],
+      "applicationIds": [
+        "app-data-platform",
+        "app-bi",
+        "app-edw"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brickId": "simc",
+      "capabilityIds": [
+        "cap-sim-lifecycle"
+      ],
+      "applicationIds": [
+        "app-sim-mgmt",
+        "app-esim"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "port",
+      "capabilityIds": [
+        "cap-number-porting"
+      ],
+      "applicationIds": [
+        "app-porting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "fibr",
+      "capabilityIds": [
+        "cap-fixed-provisioning",
+        "cap-wholesale-access"
+      ],
+      "applicationIds": [
+        "app-wholesale-gateway",
+        "app-orchestrator",
+        "app-legacy-inventory"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brickId": "cpe",
+      "capabilityIds": [
+        "cap-installation"
+      ],
+      "applicationIds": [
+        "app-acs"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "fwaa",
+      "capabilityIds": [
+        "cap-fixed-provisioning",
+        "cap-installation"
+      ],
+      "applicationIds": [
+        "app-acs",
+        "app-orchestrator"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brickId": "tvex",
+      "capabilityIds": [
+        "cap-content-partners"
+      ],
+      "applicationIds": [
+        "app-tv-platform"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "bacc",
+      "capabilityIds": [
+        "cap-business-admin"
+      ],
+      "applicationIds": [
+        "app-business-portal",
+        "app-salesforce"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "wanm",
+      "capabilityIds": [
+        "cap-managed-network"
+      ],
+      "applicationIds": [
+        "app-sdwan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "coll",
+      "capabilityIds": [
+        "cap-unified-comms"
+      ],
+      "applicationIds": [
+        "app-uc"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "iotc",
+      "capabilityIds": [
+        "cap-iot-connectivity"
+      ],
+      "applicationIds": [
+        "app-iot-platform"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "iotr",
+      "capabilityIds": [
+        "cap-iot-connectivity"
+      ],
+      "applicationIds": [
+        "app-iot-platform",
+        "app-ml-platform"
+      ],
+      "confidence": "low",
+      "note": "Anomaly handling is a product idea; the ML platform is the likely home."
+    },
+    {
+      "brickId": "nass",
+      "capabilityIds": [
+        "cap-network-assurance"
+      ],
+      "applicationIds": [
+        "app-assurance",
+        "app-netmgmt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "part",
+      "capabilityIds": [
+        "cap-wholesale-access",
+        "cap-field-service"
+      ],
+      "applicationIds": [
+        "app-wholesale-gateway",
+        "app-field-service",
+        "app-logistics"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "productLinks": [
+    {
+      "productId": "mobile",
+      "ownerId": "org-consumer-mobile",
+      "applicationIds": [
+        "app-odido-web",
+        "app-odido-app",
+        "app-dbss"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "fibre",
+      "ownerId": "org-consumer-home",
+      "applicationIds": [
+        "app-dbss",
+        "app-fixed-bss",
+        "app-serviceability"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "klik",
+      "ownerId": "org-consumer-home",
+      "applicationIds": [
+        "app-dbss",
+        "app-acs"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "tv",
+      "ownerId": "org-consumer-home",
+      "applicationIds": [
+        "app-tv-platform"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "self",
+      "ownerId": "org-it",
+      "applicationIds": [
+        "app-odido-app",
+        "app-odido-web"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "bizmobile",
+      "ownerId": "org-business-sme",
+      "applicationIds": [
+        "app-business-portal",
+        "app-dbss",
+        "app-tmo-bss"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "biznet",
+      "ownerId": "org-business-sme",
+      "applicationIds": [
+        "app-dbss",
+        "app-acs"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "wan",
+      "ownerId": "org-business-enterprise",
+      "applicationIds": [
+        "app-sdwan",
+        "app-sla-reporting"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "calling",
+      "ownerId": "org-business-enterprise",
+      "applicationIds": [
+        "app-uc"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "iot",
+      "ownerId": "org-iot",
+      "applicationIds": [
+        "app-iot-platform"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "operations",
+      "ownerId": "org-customer-ops",
+      "applicationIds": [
+        "app-servicenow-csm",
+        "app-assurance"
+      ],
+      "managementMode": "product",
+      "note": "An internal enabling product: platform run as a product."
+    }
+  ],
+  "dataLinks": [
+    {
+      "dataAssetId": "address-eligibility",
+      "dataEntityIds": [
+        "de-address"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "offer-catalog",
+      "dataEntityIds": [
+        "de-product-offering",
+        "de-product-spec",
+        "de-price-plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "service-orders",
+      "dataEntityIds": [
+        "de-customer-order",
+        "de-wholesale-order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "customer-accounts",
+      "dataEntityIds": [
+        "de-customer",
+        "de-account",
+        "de-household"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "subscription-entitlements",
+      "dataEntityIds": [
+        "de-subscription"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "invoices-payments",
+      "dataEntityIds": [
+        "de-invoice",
+        "de-payment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "usage-allowances",
+      "dataEntityIds": [
+        "de-usage-record",
+        "de-balance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "support-cases",
+      "dataEntityIds": [
+        "de-case",
+        "de-interaction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "customer-messages",
+      "dataEntityIds": [
+        "de-notification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "consent-access-records",
+      "dataEntityIds": [
+        "de-consent",
+        "de-digital-identity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "service-outcomes",
+      "dataEntityIds": [
+        "de-network-kpi"
+      ],
+      "confidence": "low"
+    },
+    {
+      "dataAssetId": "sim-registry",
+      "dataEntityIds": [
+        "de-sim",
+        "de-msisdn"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "number-port-requests",
+      "dataEntityIds": [
+        "de-port-request"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "fixed-access-inventory",
+      "dataEntityIds": [
+        "de-network-resource",
+        "de-service-instance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "customer-device-inventory",
+      "dataEntityIds": [
+        "de-cpe",
+        "de-device"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "tv-entitlements",
+      "dataEntityIds": [
+        "de-subscription"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAssetId": "business-organizations",
+      "dataEntityIds": [
+        "de-business-org",
+        "de-contact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "enterprise-network-services",
+      "dataEntityIds": [
+        "de-service-instance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAssetId": "business-voice-config",
+      "dataEntityIds": [
+        "de-service-instance"
+      ],
+      "confidence": "low"
+    },
+    {
+      "dataAssetId": "iot-fleet",
+      "dataEntityIds": [
+        "de-iot-device",
+        "de-sim"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "iot-connectivity-policies",
+      "dataEntityIds": [
+        "de-subscription"
+      ],
+      "confidence": "low"
+    },
+    {
+      "dataAssetId": "service-incidents",
+      "dataEntityIds": [
+        "de-alarm",
+        "de-case"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "partner-work-orders",
+      "dataEntityIds": [
+        "de-work-order",
+        "de-appointment"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "customerLinks": [
+    {
+      "customerId": "mobi",
+      "stakeholderIds": [
+        "sh-consumers"
+      ]
+    },
+    {
+      "customerId": "home",
+      "stakeholderIds": [
+        "sh-consumers"
+      ]
+    },
+    {
+      "customerId": "sole",
+      "stakeholderIds": [
+        "sh-business-customers"
+      ]
+    },
+    {
+      "customerId": "entp",
+      "stakeholderIds": [
+        "sh-business-customers"
+      ]
+    },
+    {
+      "customerId": "iotm",
+      "stakeholderIds": [
+        "sh-business-customers"
+      ]
+    },
+    {
+      "customerId": "serv",
+      "stakeholderIds": [
+        "sh-frontline"
+      ]
+    }
+  ],
+  "rules": {
+    "activeCommits90d": 25,
+    "lowLicenceUtilisation": 0.7,
+    "highP1Incidents90d": 3,
+    "costRisingPercent": 10
+  }
+}

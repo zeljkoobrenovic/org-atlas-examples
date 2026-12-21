@@ -1,0 +1,829 @@
+{
+  "config": {
+    "generated_at": "2026-12-15T06:00:00Z",
+    "source": "synthetic: Workday head count, aggregated per organization unit",
+    "synthetic": true,
+    "note": "Synthetic evidence invented for the illustrative Odido architecture.",
+    "summary": {
+      "units": 24
+    }
+  },
+  "fragments": [
+    {
+      "id": "org/consumer",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Consumer Business Unit",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 225,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 5,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.17
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-consumer"
+      ]
+    },
+    {
+      "id": "org/consumer-mobile",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Mobile Propositions",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 28,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.24
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-consumer-mobile"
+      ]
+    },
+    {
+      "id": "org/consumer-home",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Home & TV Propositions",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 192,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 17,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.36
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-consumer-home"
+      ]
+    },
+    {
+      "id": "org/value-brands",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Ben & Simpel Value Brands",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 216,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 8,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.13
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-value-brands"
+      ]
+    },
+    {
+      "id": "org/retail",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Retail & Telesales",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 42,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.41
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-retail"
+      ]
+    },
+    {
+      "id": "org/business",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Business Market Unit",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 383,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 40,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.16
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-business"
+      ]
+    },
+    {
+      "id": "org/business-sme",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "SME Sales & Service",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 146,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 13,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.06
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-business-sme"
+      ]
+    },
+    {
+      "id": "org/business-enterprise",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Enterprise & Public Sector",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 407,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 7,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.21
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-business-enterprise"
+      ]
+    },
+    {
+      "id": "org/iot",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "IoT Solutions",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 61,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.3
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-iot"
+      ]
+    },
+    {
+      "id": "org/customer-ops",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Customer Operations",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 68,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 1,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.21
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-customer-ops"
+      ]
+    },
+    {
+      "id": "org/care",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Customer Care",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 301,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 22,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.3
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-care"
+      ]
+    },
+    {
+      "id": "org/fulfilment",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Fulfilment & Field Partner Management",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 114,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.07
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-fulfilment"
+      ]
+    },
+    {
+      "id": "org/billing-ops",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Billing & Collections",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 338,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 28,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.1
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-billing-ops"
+      ]
+    },
+    {
+      "id": "org/technology",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Technology",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 86,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 61,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.06
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-technology"
+      ]
+    },
+    {
+      "id": "org/network",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Network Engineering & Operations",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 300,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 187,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.18
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-network"
+      ]
+    },
+    {
+      "id": "org/it",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "IT & Digital Platforms",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 391,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 297,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.27
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-it"
+      ]
+    },
+    {
+      "id": "org/ea",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Enterprise Architecture Office",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 160,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 133,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.17
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-ea"
+      ]
+    },
+    {
+      "id": "org/security",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Security & Privacy Office",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 223,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 129,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.31
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-security"
+      ]
+    },
+    {
+      "id": "org/data-office",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Data & Analytics Office",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 136,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 84,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.22
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-data-office"
+      ]
+    },
+    {
+      "id": "org/finance",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Finance & Procurement",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 248,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 27,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.37
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-finance"
+      ]
+    },
+    {
+      "id": "org/marketing",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Marketing & Brand",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 52,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.19
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-marketing"
+      ]
+    },
+    {
+      "id": "org/legal",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Legal, Regulatory & Compliance",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 255,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.26
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-legal"
+      ]
+    },
+    {
+      "id": "org/people",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "People & Culture",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 368,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 7,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.44
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-people"
+      ]
+    },
+    {
+      "id": "org/wholesale",
+      "type": "org-unit-headcount",
+      "icon": "evidence-people.png",
+      "title": "Wholesale & Partnerships",
+      "description": "Aggregated head count; no individual records.",
+      "facts": [
+        {
+          "key": "headcount",
+          "label": "head count",
+          "value": 183,
+          "summable": true
+        },
+        {
+          "key": "engineers",
+          "label": "engineers",
+          "value": 15,
+          "summable": true
+        },
+        {
+          "key": "contractorShare",
+          "label": "contractor share",
+          "value": 0.2
+        }
+      ],
+      "links": [],
+      "tags": [
+        "people",
+        "aggregated"
+      ],
+      "subjects": [
+        "portfolio:org-wholesale"
+      ]
+    }
+  ]
+}

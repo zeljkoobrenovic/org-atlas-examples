@@ -1,0 +1,595 @@
+{
+  "config": {
+    "generated_at": "2026-12-15T06:00:00Z",
+    "source": "synthetic: procurement contract register and SSO usage logs",
+    "synthetic": true,
+    "note": "Synthetic evidence invented for the illustrative Odido architecture.",
+    "summary": {
+      "subscriptions": 18
+    }
+  },
+  "fragments": [
+    {
+      "id": "saas/cms",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Headless CMS",
+      "description": "Contentful subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 29170.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 60
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 47
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-cms"
+      ]
+    },
+    {
+      "id": "saas/salesforce",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "B2B Sales Cloud",
+      "description": "Salesforce subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 102340.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 1400
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 1210
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-salesforce"
+      ]
+    },
+    {
+      "id": "saas/b2b-cpq",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Enterprise CPQ",
+      "description": "Salesforce subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 63850.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 120
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 52
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-b2b-cpq"
+      ]
+    },
+    {
+      "id": "saas/payments",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Payment Hub",
+      "description": "Adyen (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 33980.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-payments"
+      ]
+    },
+    {
+      "id": "saas/coupa",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Procurement Suite",
+      "description": "Coupa subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 63240.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 900
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 410
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-coupa"
+      ]
+    },
+    {
+      "id": "saas/workday",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "HR Suite",
+      "description": "Workday subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 59610.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 5400
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 5150
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-workday"
+      ]
+    },
+    {
+      "id": "saas/servicenow-csm",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Customer Service Management",
+      "description": "ServiceNow subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 109000.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 2600
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 2380
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-servicenow-csm"
+      ]
+    },
+    {
+      "id": "saas/genesys",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Cloud Contact Centre",
+      "description": "Genesys subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 80170.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 2200
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 2050
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-genesys"
+      ]
+    },
+    {
+      "id": "saas/field-service",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Field Service & Appointments",
+      "description": "ServiceNow subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 47910.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 350
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 301
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-field-service"
+      ]
+    },
+    {
+      "id": "saas/logistics",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Logistics Partner Portal",
+      "description": "3PL partner subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 67580.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-logistics"
+      ]
+    },
+    {
+      "id": "saas/assurance",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Service Assurance & AIOps",
+      "description": "ServiceNow subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 189290.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-assurance"
+      ]
+    },
+    {
+      "id": "saas/uc",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Unified Communications Platform",
+      "description": "UC vendor subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 262320.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 5600
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 5020
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-uc"
+      ]
+    },
+    {
+      "id": "saas/iot-platform",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "IoT Connectivity Management Platform",
+      "description": "Ericsson (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 271960.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-iot-platform"
+      ]
+    },
+    {
+      "id": "saas/bi",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Self-Service BI",
+      "description": "Microsoft subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 71820.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 1100
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 640
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-bi"
+      ]
+    },
+    {
+      "id": "saas/consent",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Consent & Preference Centre",
+      "description": "OneTrust (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 31760.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-consent"
+      ]
+    },
+    {
+      "id": "saas/iga",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Workforce Identity & Governance",
+      "description": "Microsoft / CyberArk subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 283560.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 5600
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 5400
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-iga"
+      ]
+    },
+    {
+      "id": "saas/soc",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Security Operations (SIEM/SOAR)",
+      "description": "Microsoft subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 286560.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-soc"
+      ]
+    },
+    {
+      "id": "saas/grc",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "GRC & Policy Management",
+      "description": "ServiceNow subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 66730.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 140
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 118
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-grc"
+      ]
+    }
+  ]
+}

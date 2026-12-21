@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Organisation atlases</title>
+    ${style}
+    <style>
+        .app-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-top: 18px; }
+        .app { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 22px 16px; border: 1px solid var(--line); border-radius: var(--radius);
+            background: #fff; box-shadow: var(--shadow); transition: box-shadow .15s ease, transform .15s ease; }
+        .app:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
+        .app-icon svg { width: 84px; height: 84px; margin-bottom: 12px; }
+        .app .name { font-weight: 700; font-size: 16px; color: #5009DC; }
+        .app .description { font-size: 13px; color: var(--muted); line-height: 1.45; margin-top: 6px; }
+        h1 { font-size: 44px; font-weight: 400; margin: 28px 0 4px; }
+    </style>
+</head>
+<body>
+<div class="page">
+    <h1>Organisation atlases</h1>
+    <p class="muted" style="font-size:17px;max-width:900px">Each atlas shows one organisation in four views: product-centric, portfolio-centric, the links between them, and the evidence that checks both.</p>
+    <div class="app-grid">${cards}</div>
+</div>
+</body>
+</html>

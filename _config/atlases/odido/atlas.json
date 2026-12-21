@@ -1,0 +1,16 @@
+{
+  "name": "Odido",
+  "title": "Odido organisation atlas",
+  "description": "One organisation seen two ways: product-centric (customers, products and the bricks they are built from) and portfolio-centric (capabilities, applications, standards and roadmap), joined by explicit links and checked against evidence.",
+  "disclaimer": "Illustrative. Both views are independent models of Odido built from public sources and invention; the links are judgment calls; every evidence number (cost, commits, incidents, licences, head count) is synthetic. Nothing here describes Odido's actual organisation, systems or plans.",
+  "views": {
+    "product": {
+      "project": "../productscape-examples",
+      "domain": "other/odido"
+    },
+    "portfolio": {
+      "project": "../ea-examples",
+      "architecture": "telecom/odido"
+    }
+  }
+}
