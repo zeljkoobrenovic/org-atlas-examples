@@ -1,0 +1,619 @@
+{
+  "description": "Authored links between the BUX product view (Productscape) and the BUX portfolio view (EA). Each link is a judgment from names and descriptions on both sides, with a confidence level.",
+  "brickLinks": [
+    {
+      "brickId": "onbd",
+      "capabilityIds": [
+        "cap-onboarding",
+        "cap-kyc"
+      ],
+      "applicationIds": [
+        "app-onboarding",
+        "app-idv",
+        "app-screening",
+        "app-client-master"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "iden",
+      "capabilityIds": [
+        "cap-client-auth"
+      ],
+      "applicationIds": [
+        "app-client-identity",
+        "app-group-ciam"
+      ],
+      "confidence": "medium",
+      "note": "Moves from the self-hosted Keycloak service to group CIAM in Transition 2; the product view does not show the move yet."
+    },
+    {
+      "brickId": "appr",
+      "capabilityIds": [
+        "cap-appropriateness"
+      ],
+      "applicationIds": [
+        "app-appropriateness"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "tier",
+      "capabilityIds": [
+        "cap-tiers"
+      ],
+      "applicationIds": [
+        "app-billing",
+        "app-subscription-legacy"
+      ],
+      "confidence": "medium",
+      "note": "Tier entitlements still partly live in the legacy subscription manager until Transition 1."
+    },
+    {
+      "brickId": "inst",
+      "capabilityIds": [
+        "cap-instrument-data"
+      ],
+      "applicationIds": [
+        "app-instrument-master",
+        "app-market-data"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "disc",
+      "capabilityIds": [
+        "cap-discovery"
+      ],
+      "applicationIds": [
+        "app-instrument-master",
+        "app-website"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brickId": "plan",
+      "capabilityIds": [
+        "cap-investment-plans"
+      ],
+      "applicationIds": [
+        "app-plan-engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "mpor",
+      "capabilityIds": [
+        "cap-model-portfolios"
+      ],
+      "applicationIds": [
+        "app-model-portfolio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "ordr",
+      "capabilityIds": [
+        "cap-order-mgmt"
+      ],
+      "applicationIds": [
+        "app-oms",
+        "app-zero-order-batch"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "exec",
+      "capabilityIds": [
+        "cap-execution"
+      ],
+      "applicationIds": [
+        "app-execution-gateway",
+        "app-clearing-platform"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "frac",
+      "capabilityIds": [
+        "cap-fractional"
+      ],
+      "applicationIds": [
+        "app-fractional-engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "cost",
+      "capabilityIds": [
+        "cap-cost-disclosure"
+      ],
+      "applicationIds": [
+        "app-cost-engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "port",
+      "capabilityIds": [
+        "cap-portfolio-reporting"
+      ],
+      "applicationIds": [
+        "app-portfolio-service",
+        "app-position-keeping"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "mony",
+      "capabilityIds": [
+        "cap-payments",
+        "cap-safeguarding"
+      ],
+      "applicationIds": [
+        "app-payments-hub",
+        "app-psp",
+        "app-client-money-ledger"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "cint",
+      "capabilityIds": [
+        "cap-cash-interest"
+      ],
+      "applicationIds": [
+        "app-interest-engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "savn",
+      "capabilityIds": [
+        "cap-savings"
+      ],
+      "applicationIds": [
+        "app-savings-gateway",
+        "app-abn-savings-ledger"
+      ],
+      "confidence": "medium",
+      "note": "Both applications are planned; today savings access is a product promise without a running system in the portfolio."
+    },
+    {
+      "brickId": "feeb",
+      "capabilityIds": [
+        "cap-pricing"
+      ],
+      "applicationIds": [
+        "app-billing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "cust",
+      "capabilityIds": [
+        "cap-custody"
+      ],
+      "applicationIds": [
+        "app-clearing-platform",
+        "app-position-keeping",
+        "app-recon-legacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "corp",
+      "capabilityIds": [
+        "cap-corporate-actions"
+      ],
+      "applicationIds": [
+        "app-corporate-actions"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "lend",
+      "capabilityIds": [
+        "cap-securities-lending"
+      ],
+      "applicationIds": [
+        "app-sec-lending"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "xfer",
+      "capabilityIds": [
+        "cap-portfolio-transfer"
+      ],
+      "applicationIds": [
+        "app-transfer-desk"
+      ],
+      "confidence": "low",
+      "note": "The product view treats transfers as an invest brick; the portfolio has only a tolerated desk tool and manual steps."
+    },
+    {
+      "brickId": "taxr",
+      "capabilityIds": [
+        "cap-client-tax"
+      ],
+      "applicationIds": [
+        "app-tax-engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "supp",
+      "capabilityIds": [
+        "cap-support"
+      ],
+      "applicationIds": [
+        "app-support-desk",
+        "app-ops-workbench",
+        "app-service-cloud"
+      ],
+      "confidence": "medium",
+      "note": "Support moves from Freshdesk to Service Cloud (ADR-008 still proposed)."
+    },
+    {
+      "brickId": "comm",
+      "capabilityIds": [
+        "cap-notifications"
+      ],
+      "applicationIds": [
+        "app-notification-service",
+        "app-engagement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "crsk",
+      "capabilityIds": [
+        "cap-transaction-monitoring"
+      ],
+      "applicationIds": [
+        "app-transaction-monitoring",
+        "app-screening"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brickId": "regr",
+      "capabilityIds": [
+        "cap-execution-quality",
+        "cap-regulatory-reporting"
+      ],
+      "applicationIds": [
+        "app-records-archive",
+        "app-mifir-reporting"
+      ],
+      "confidence": "low",
+      "note": "One brick covers what the portfolio splits over best execution, record keeping and transaction reporting."
+    }
+  ],
+  "productLinks": [
+    {
+      "productId": "basic",
+      "ownerId": "org-investing-team",
+      "applicationIds": [
+        "app-bux-app",
+        "app-oms",
+        "app-portfolio-service"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "plus",
+      "ownerId": "org-investing-team",
+      "applicationIds": [
+        "app-bux-app",
+        "app-billing",
+        "app-interest-engine"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "prime",
+      "ownerId": "org-investing-team",
+      "applicationIds": [
+        "app-bux-app",
+        "app-billing",
+        "app-model-portfolio"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "iplan",
+      "ownerId": "org-investing-team",
+      "applicationIds": [
+        "app-bux-app",
+        "app-plan-engine"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "pplan",
+      "ownerId": "org-investing-team",
+      "applicationIds": [
+        "app-bux-app",
+        "app-plan-engine",
+        "app-model-portfolio"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "intr",
+      "ownerId": "org-money-team",
+      "applicationIds": [
+        "app-bux-app",
+        "app-interest-engine",
+        "app-client-money-ledger"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "save",
+      "ownerId": "org-money-team",
+      "applicationIds": [
+        "app-savings-gateway",
+        "app-abn-savings-ledger"
+      ],
+      "managementMode": "product",
+      "note": "Planned with ABN AMRO; the ledger is a group platform."
+    },
+    {
+      "productId": "loan",
+      "ownerId": "org-asset-team",
+      "applicationIds": [
+        "app-sec-lending"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "move",
+      "ownerId": "org-investment-ops",
+      "applicationIds": [
+        "app-transfer-desk"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "productId": "oper",
+      "ownerId": "org-operations",
+      "applicationIds": [
+        "app-ops-workbench",
+        "app-support-desk"
+      ],
+      "managementMode": "product",
+      "note": "An internal enabling product: the operations workbench run as a product."
+    }
+  ],
+  "dataLinks": [
+    {
+      "dataAssetId": "client-profile",
+      "dataEntityIds": [
+        "de-client",
+        "de-investment-account"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "access-and-device-record",
+      "dataEntityIds": [
+        "de-credential"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "appropriateness-result",
+      "dataEntityIds": [
+        "de-appropriateness-result"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "tier-entitlement",
+      "dataEntityIds": [
+        "de-tier-subscription"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "instrument-reference",
+      "dataEntityIds": [
+        "de-instrument"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "investment-plan",
+      "dataEntityIds": [
+        "de-investment-plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "model-portfolio",
+      "dataEntityIds": [
+        "de-model-portfolio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "order-record",
+      "dataEntityIds": [
+        "de-order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "trade-execution",
+      "dataEntityIds": [
+        "de-trade"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "fractional-allocation",
+      "dataEntityIds": [
+        "de-fractional-allocation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "cost-disclosure",
+      "dataEntityIds": [
+        "de-cost-disclosure"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "portfolio-snapshot",
+      "dataEntityIds": [
+        "de-position"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAssetId": "client-money-ledger",
+      "dataEntityIds": [
+        "de-cash-ledger",
+        "de-payment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "interest-accrual",
+      "dataEntityIds": [
+        "de-interest-accrual"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "savings-relationship",
+      "dataEntityIds": [
+        "de-savings-account"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "tariff-and-fee-record",
+      "dataEntityIds": [
+        "de-tariff",
+        "de-fee-charge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "custody-position",
+      "dataEntityIds": [
+        "de-position",
+        "de-recon-break"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "corporate-action",
+      "dataEntityIds": [
+        "de-corporate-action"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "lending-agreement",
+      "dataEntityIds": [
+        "de-lending-agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "transfer-case",
+      "dataEntityIds": [
+        "de-transfer-case"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "tax-record",
+      "dataEntityIds": [
+        "de-tax-record"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "support-case",
+      "dataEntityIds": [
+        "de-support-case"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAssetId": "notification-record",
+      "dataEntityIds": [
+        "de-notification",
+        "de-consent"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAssetId": "risk-decision",
+      "dataEntityIds": [
+        "de-risk-alert",
+        "de-kyc-record"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAssetId": "regulatory-evidence",
+      "dataEntityIds": [
+        "de-regulatory-record",
+        "de-transaction-report"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "customerLinks": [
+    {
+      "customerId": "begn",
+      "stakeholderIds": [
+        "sh-investors"
+      ]
+    },
+    {
+      "customerId": "plan",
+      "stakeholderIds": [
+        "sh-investors"
+      ]
+    },
+    {
+      "customerId": "actv",
+      "stakeholderIds": [
+        "sh-investors"
+      ]
+    },
+    {
+      "customerId": "swch",
+      "stakeholderIds": [
+        "sh-investors"
+      ]
+    },
+    {
+      "customerId": "cash",
+      "stakeholderIds": [
+        "sh-savers"
+      ]
+    },
+    {
+      "customerId": "opsu",
+      "stakeholderIds": [
+        "sh-client-ops"
+      ]
+    }
+  ],
+  "rules": {
+    "activeCommits90d": 25,
+    "lowLicenceUtilisation": 0.7,
+    "highP1Incidents90d": 3,
+    "costRisingPercent": 10
+  }
+}

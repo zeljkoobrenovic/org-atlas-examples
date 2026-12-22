@@ -1,0 +1,99 @@
+{
+  "config": {
+    "generated_at": "2026-12-15T06:00:00Z",
+    "source": "synthetic: ABN AMRO intra-group recharge statement",
+    "synthetic": true,
+    "note": "Synthetic evidence invented for the illustrative BUX architecture.",
+    "summary": {
+      "lines": 3
+    }
+  },
+  "fragments": [
+    {
+      "id": "group/clearing-platform",
+      "type": "group-recharge",
+      "icon": "evidence-dc.png",
+      "title": "ABN AMRO Clearing Custody & Settlement (modelled)",
+      "description": "Monthly intra-group service recharge from ABN AMRO.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly recharge",
+          "value": 33270.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "basis",
+          "label": "charging basis",
+          "value": "per settled trade and per account"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "recharge"
+      ],
+      "subjects": [
+        "portfolio:app-clearing-platform"
+      ]
+    },
+    {
+      "id": "group/landing-zone-onboarding",
+      "type": "group-recharge",
+      "icon": "evidence-dc.png",
+      "title": "Group cloud landing zone onboarding",
+      "description": "Onboarding fee for the group Azure landing zone ahead of Transition 1.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly recharge",
+          "value": 6200,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "basis",
+          "label": "charging basis",
+          "value": "fixed fee"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "recharge"
+      ],
+      "subjects": [
+        "portfolio:tech-abn-landing-zone"
+      ]
+    },
+    {
+      "id": "group/shared-compliance-services",
+      "type": "group-recharge",
+      "icon": "evidence-dc.png",
+      "title": "Group compliance shared services",
+      "description": "Recharge for group compliance advisory; no cost centre mapping.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly recharge",
+          "value": 8900,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "basis",
+          "label": "charging basis",
+          "value": "allocation key"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "recharge",
+        "unallocated"
+      ],
+      "subjects": []
+    }
+  ]
+}

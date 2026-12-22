@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BUX atlas</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Ubuntu:400,500,700&display=swap">
+<style>
+    :root {
+        --bg: #ffffff; --panel: #ffffff; --surface: #f8fafc; --surface-muted: #eef2f7;
+        --ink: #1f2430; --ink-soft: #5b6472; --muted: #6b7280; --line: #e5e7eb; --line-strong: #d1d5db;
+        --accent: #2563eb; --accent-ink: #1d4ed8; --accent-soft: #eff4ff; --accent-line: #c9dbff; --highlight: #dbeafe;
+        --radius: 14px; --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 6px 18px rgba(16, 24, 40, .06);
+        --shadow-hover: 0 2px 6px rgba(16, 24, 40, .08), 0 14px 30px rgba(16, 24, 40, .12);
+        --product: #7c3aed; --product-soft: #f5f3ff; --product-line: #ddd6fe;
+        --portfolio: #1d4ed8; --portfolio-soft: #eff6ff; --portfolio-line: #bfdbfe;
+        --links: #0f766e; --links-soft: #f0fdfa; --links-line: #99f6e4;
+        --evidence: #b45309; --evidence-soft: #fffbeb; --evidence-line: #fde68a;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: Ubuntu, Optima, Segoe, 'Segoe UI', Candara, Calibri, Arial, sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; color: inherit; }
+    .page { max-width: 1480px; margin: 0 auto; padding: 0 28px 40px; }
+    .muted { color: var(--muted); }
+    .small { font-size: 12.5px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+
+    /* ---------- top navigation ---------- */
+    .atlas-nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .atlas-nav .brand { display: flex; align-items: center; gap: 8px; font-weight: 500; margin-right: 14px; }
+    .atlas-nav .brand svg { width: 26px; height: 26px; }
+    .atlas-nav a.view { color: var(--muted); padding: 5px 11px; border-radius: 7px; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .atlas-nav a.view i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); display: inline-block; }
+    .atlas-nav a.view:hover { background: var(--surface); color: var(--ink); }
+    .atlas-nav a.view.active { background: var(--highlight); color: var(--accent-ink); font-weight: 600; }
+    .atlas-nav .nav-extra { margin-left: auto; font-size: 12.5px; color: var(--muted); }
+    .atlas-nav .nav-extra a:hover { color: var(--ink); }
+    .atlas-nav .sep { width: 1px; height: 20px; background: var(--line); margin: 0 6px; }
+
+    /* ---------- hero ---------- */
+    .hero { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 22px; align-items: start; padding: 26px 0 14px; }
+    .hero-icon svg, .hero-icon img { width: 92px; height: 92px; }
+    .badge { display: inline-block; font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); border: 1px dashed var(--line-strong); border-radius: 999px; padding: 1px 9px; }
+    .hero h1 { margin: 6px 0 4px; font-size: 48px; line-height: 1.08; font-weight: 400; }
+    .hero .subtitle { margin: 0; color: var(--muted); font-size: 18px; line-height: 1.45; max-width: 1000px; }
+    .stats { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .stat { font-size: 12.5px; color: var(--accent-ink); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 10px; }
+    .stat b { font-weight: 700; }
+    @media (max-width: 800px) { .hero { grid-template-columns: 56px minmax(0, 1fr); } .hero-icon svg { width: 56px; height: 56px; } .hero h1 { font-size: 32px; } }
+
+    /* ---------- tabs ---------- */
+    .tabs { display: flex; gap: 2px; border-bottom: 1px solid var(--line); margin: 8px 0 18px; flex-wrap: wrap; }
+    .tabs button { border: 0; background: none; padding: 10px 16px; color: var(--muted); font-weight: 500; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+    .tabs button.on { color: var(--accent-ink); border-bottom-color: var(--accent); }
+    .panel[hidden] { display: none; }
+
+    /* ---------- building blocks ---------- */
+    .section-title { margin: 26px 0 10px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); font-weight: 500; }
+    .lead { color: var(--ink-soft); font-size: 14.5px; line-height: 1.55; max-width: 1000px; margin: 0 0 14px; }
+    .card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 14px 16px; box-shadow: var(--shadow); }
+    .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(var(--min, 320px), 1fr)); }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 14px; }
+    .toolbar input[type="search"], .toolbar select { border: 1px solid var(--line-strong); border-radius: 8px; padding: 6px 10px; background: #fff; font-size: 13.5px; }
+    .toolbar input[type="search"] { min-width: 240px; }
+    .toolbar label { font-size: 13.5px; color: var(--ink-soft); display: inline-flex; gap: 6px; align-items: center; }
+    .segmented { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 8px; overflow: hidden; }
+    .segmented button { border: 0; background: #fff; padding: 6px 12px; font-size: 13px; cursor: pointer; color: var(--ink-soft); }
+    .segmented button + button { border-left: 1px solid var(--line-strong); }
+    .segmented button.on { background: var(--accent-soft); color: var(--accent-ink); font-weight: 500; }
+    .chip { display: inline-flex; align-items: center; gap: 5px; max-width: 100%; padding: 2px 9px 2px 7px; margin: 2px 3px 2px 0; border-radius: 999px; font-size: 12.5px; line-height: 1.35;
+        background: var(--soft); border: 1px solid var(--edge); color: var(--ink); }
+    .chip::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--c); flex: none; }
+    .chip.product { --c: var(--product); --soft: var(--product-soft); --edge: var(--product-line); }
+    .chip.portfolio { --c: var(--portfolio); --soft: var(--portfolio-soft); --edge: var(--portfolio-line); }
+    a.chip:hover { border-color: var(--c); }
+    .pill { display: inline-block; font-size: 11px; line-height: 1.5; border-radius: 999px; padding: 0 7px; margin: 0 3px 0 0; border: 1px solid color-mix(in srgb, var(--pill) 35%, transparent);
+        background: color-mix(in srgb, var(--pill) 10%, white); color: color-mix(in srgb, var(--pill) 80%, black); white-space: nowrap; }
+    .sev { display: inline-block; font-size: 10.5px; border-radius: 999px; padding: 1px 8px; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; }
+    .sev.high { background: #fde2e1; color: #991b1b; }
+    .sev.medium { background: #fdf0d5; color: #92400e; }
+    .sev.low { background: #e8eef6; color: #334155; }
+    table.data { width: 100%; border-collapse: collapse; font-size: 13.5px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+    table.data th { text-align: left; font-weight: 500; color: var(--ink-soft); background: var(--surface); padding: 9px 10px; border-bottom: 1px solid var(--line); font-size: 12.5px; }
+    table.data td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    table.data tr:last-child td { border-bottom: 0; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .empty-note { color: var(--muted); font-size: 13.5px; padding: 14px; border: 1px dashed var(--line-strong); border-radius: 10px; }
+    .note-box { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; border-radius: 10px; padding: 8px 12px; font-size: 13px; margin: 0 0 14px; }
+    .footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); line-height: 1.5; }
+</style>
+
+    <style>
+        /* The product and portfolio views are whole sites of their own; this page keeps the atlas
+           nav on top and shows the site underneath. The hash holds the site page (#start/index.html). */
+        html, body { height: 100%; }
+        body { display: flex; flex-direction: column; overflow: hidden; }
+        .frame-head { padding: 0 28px; background: var(--bg); flex: none; }
+        .frame-head .atlas-nav { max-width: none; }
+        iframe.view-frame { flex: 1 1 auto; width: 100%; border: 0; display: block; background: #fff; }
+    </style>
+</head>
+<body>
+<div class="frame-head"><div id="nav"></div></div>
+<iframe class="view-frame" id="frame" title="View"></iframe>
+<script src="../atlas.js"></script>
+<script>
+    /* Shared atlas helpers. Reads window.ORG_ATLAS (atlas.js). ROOT is the path from this
+       page to the atlas folder; the two views are linked through D.sites. */
+    const A = (() => {
+        const D = window.ORG_ATLAS;
+        const ROOT = '../';
+        const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[ch]));
+        const KEYS = {product: 'products', brick: 'bricks', data: 'dataAssets', customer: 'customers'};
+        const LABEL = {product: 'Product', brick: 'Product brick', data: 'Data asset', customer: 'Customer'};
+        const productIndex = {};
+        Object.entries(KEYS).forEach(([kind, key]) => (D.product[key] || []).forEach(item => productIndex[kind + '/' + item.id] = {...item, kind}));
+        const P = D.portfolio.elements;
+        const ofType = type => Object.values(P).filter(e => e.type === type);
+        const productItem = (kind, id) => productIndex[kind + '/' + id];
+        /* siteUrl points straight into a site; viewUrl shows that page under the atlas nav (product/ or portfolio/ frame page). */
+        const siteUrl = (view, page) => ROOT + D.sites[view] + page;
+        const viewUrl = (view, page = 'start/index.html') => ROOT + view + '/index.html#' + page;
+        const productUrl = (kind, id) => productItem(kind, id) ? viewUrl('product', productItem(kind, id).page) : '';
+        const portfolioUrl = id => P[id] ? viewUrl('portfolio', P[id].page) : '';
+
+        function chip(ref, label) {
+            const [namespace, rest] = String(ref).split(':');
+            if (namespace === 'product') {
+                const [kind, id] = rest.split('/');
+                const item = productItem(kind, id);
+                const text = esc(label || (item ? item.name : id));
+                const title = esc((LABEL[kind] || kind) + ' in the product view');
+                return item ? `<a class="chip product" href="${productUrl(kind, id)}" title="${title}">${text}</a>` : `<span class="chip product">${text}</span>`;
+            }
+            const element = P[rest];
+            const text = esc(label || (element ? element.name : rest));
+            const title = esc((element ? D.portfolio.typeNames[element.type] : 'Element') + ' in the portfolio view');
+            return element ? `<a class="chip portfolio" href="${portfolioUrl(rest)}" title="${title}">${text}</a>` : `<span class="chip portfolio">${text}</span>`;
+        }
+        const pc = id => chip('portfolio:' + id);
+        const COLORS = {
+            time: {invest: '#16a34a', tolerate: '#d97706', migrate: '#2563eb', eliminate: '#dc2626'},
+            status: {invest: '#16a34a', sustaining: '#2563eb', divest: '#dc2626'},
+            lifecycle: {planned: '#7c3aed', active: '#16a34a', 'phasing-out': '#d97706', retired: '#9ca3af'},
+            confidence: {high: '#16a34a', medium: '#d97706', low: '#dc2626'},
+        };
+        const pill = (vocab, value) => value ? `<span class="pill" style="--pill:${(COLORS[vocab] || {})[value] || '#64748b'}">${esc(value)}</span>` : '';
+        const money = value => 'EUR ' + Math.round(value || 0).toLocaleString('en-US');
+        const compact = value => value >= 1e6 ? (value / 1e6).toFixed(1) + 'M' : value >= 1e3 ? Math.round(value / 1e3) + 'k' : String(Math.round(value || 0));
+        const observed = id => D.reconciliation.observed[id] || null;
+        const setText = (id, html) => { const node = document.getElementById(id); if (node) node.innerHTML = html; };
+
+        const ICONS = {
+            atlas: '<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.6 3.9 5.8 3.9 9.5s-1.3 6.9-3.9 9.5M12 2.5C9.4 5.1 8.1 8.3 8.1 12s1.3 6.9 3.9 9.5"/>',
+            product: '<path d="M12 2.8l8 4.4v9.6l-8 4.4-8-4.4V7.2z"/><path d="M4 7.2l8 4.4 8-4.4M12 11.6v9.6"/>',
+            portfolio: '<rect x="3" y="3.5" width="7.5" height="7.5" rx="1.2"/><rect x="13.5" y="3.5" width="7.5" height="7.5" rx="1.2"/><rect x="3" y="13" width="7.5" height="7.5" rx="1.2"/><rect x="13.5" y="13" width="7.5" height="7.5" rx="1.2"/>',
+            links: '<circle cx="5" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="19" cy="18" r="2.2"/><circle cx="12" cy="12" r="2.2"/><path d="M7 7l3.3 3.6M7 17l3.3-3.6M17 7l-3.3 3.6M17 17l-3.3-3.6"/>',
+            evidence: '<path d="M4 20V10M9.3 20V4M14.6 20v-7M20 20V7"/><path d="M2.5 20.5h19"/>',
+        };
+        const icon = (name, color = '#111827', width = 1.5) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg>`;
+        const VIEW = {
+            product: {title: 'Product view', color: 'var(--product)', hex: '#7c3aed'},
+            portfolio: {title: 'Portfolio view', color: 'var(--portfolio)', hex: '#1d4ed8'},
+            links: {title: 'Links', color: 'var(--links)', hex: '#0f766e'},
+            evidence: {title: 'Evidence', color: 'var(--evidence)', hex: '#b45309'},
+        };
+
+        function nav(active) {
+            const item = (view, href) => `<a class="view${view === active ? ' active' : ''}" href="${href}" style="--c:${VIEW[view].color}"><i></i>${VIEW[view].title}</a>`;
+            setText('nav', `<nav class="atlas-nav" aria-label="Atlas views"><a class="brand" href="${ROOT}index.html">${icon('atlas')}<span>${esc(D.atlas.name)} atlas</span></a>` +
+                `<a class="view${active === 'home' ? ' active' : ''}" href="${ROOT}index.html">Home</a><span class="sep"></span>` +
+                item('product', viewUrl('product')) + item('portfolio', viewUrl('portfolio')) +
+                item('links', ROOT + 'links/index.html') + item('evidence', ROOT + 'evidence/index.html') +
+                '<span class="nav-extra" id="nav_extra"></span></nav>');
+        }
+        function hero({view, badge, title, subtitle, stats}) {
+            setText('hero', `<div class="hero-icon">${icon(view, VIEW[view] ? VIEW[view].hex : '#111827')}</div><div><span class="badge">${esc(badge)}</span>` +
+                `<h1>${esc(title)}</h1><p class="subtitle">${esc(subtitle)}</p>` +
+                `<div class="stats">${(stats || []).map(([v, l]) => `<span class="stat"><b>${esc(v)}</b> ${esc(l)}</span>`).join('')}</div></div>`);
+        }
+        function tabs(containerId, initial) {
+            const bar = document.getElementById(containerId);
+            const buttons = [...bar.querySelectorAll('button[data-tab]')];
+            function open(name, push = true) {
+                if (!buttons.some(b => b.dataset.tab === name)) name = buttons[0].dataset.tab;
+                buttons.forEach(b => {
+                    b.classList.toggle('on', b.dataset.tab === name);
+                    document.getElementById('panel_' + b.dataset.tab).hidden = b.dataset.tab !== name;
+                });
+                if (push) history.replaceState(null, '', '#' + name);
+                window.dispatchEvent(new CustomEvent('atlas-tab', {detail: name}));
+            }
+            bar.addEventListener('click', event => { const b = event.target.closest('button[data-tab]'); if (b) open(b.dataset.tab); });
+            window.addEventListener('hashchange', () => open(location.hash.slice(1), false));
+            open(location.hash.slice(1) || initial, false);
+            return open;
+        }
+        const footer = () => setText('footer', `<div class="footer">${esc(D.atlas.disclaimer || '')}<br>Product view: ${esc(D.product.name)} (Productscape). Portfolio view: ${esc(D.portfolio.name)} (ea-factory). Built with orgatlas.py.</div>`);
+
+        return {D, ROOT, P, esc, ofType, productItem, productUrl, portfolioUrl, siteUrl, viewUrl, chip, pc, pill, money, compact, observed,
+            setText, icon, VIEW, nav, hero, tabs, footer, LABEL};
+    })();
+</script>
+
+<script>
+    const VIEW = 'portfolio';
+    const D = A.D, frame = document.getElementById('frame');
+    A.nav(VIEW);
+    const base = A.siteUrl(VIEW, '');
+    const baseAbs = new URL(base, location.href).href;
+    const START = 'start/index.html';
+    // Only site-relative pages: no scheme, no absolute path, no climbing out of the site.
+    const safe = page => page && !/^[a-z][a-z0-9+.-]*:|^\/|(^|\/)\.\.(\/|$)/i.test(page) ? page : START;
+    let current = null;
+
+    function setExtra(href) {
+        A.setText('nav_extra', `<a href="${A.esc(href)}" target="_top" title="Leave the atlas and open this page on its own">Open on its own ↗</a>`);
+    }
+    function show(page) {
+        page = safe(decodeURIComponent(page || ''));
+        if (page === current) return;
+        current = page;
+        frame.src = base + page;
+        setExtra(base + page);
+    }
+    frame.addEventListener('load', () => {
+        // Follow navigation inside the site so the address bar stays a deep link. Browsers block
+        // reading the frame's location on file://; the atlas then just keeps the first page.
+        try {
+            const href = frame.contentWindow.location.href;
+            document.title = (frame.contentDocument.title || A.VIEW[VIEW].title) + ' (' + D.atlas.name + ' atlas)';
+            setExtra(href);
+            if (href.startsWith(baseAbs)) {
+                current = href.slice(baseAbs.length);
+                history.replaceState(null, '', '#' + current);
+            }
+        } catch (error) { /* cross-origin frame: nothing to follow */ }
+    });
+    window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+    document.title = A.VIEW[VIEW].title + ' (' + D.atlas.name + ' atlas)';
+    show(location.hash.slice(1));
+</script>
+</body>
+</html>

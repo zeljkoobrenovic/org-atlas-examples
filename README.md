@@ -20,6 +20,7 @@ link through those frame pages, and "Open on its own" leaves the atlas.
 | Atlas | Description |
 | --- | --- |
 | [Odido](_config/atlases/odido/atlas.json) | The illustrative Odido product view and portfolio view, linked, with synthetic evidence |
+| [BUX](_config/atlases/bux/atlas.json) | The illustrative BUX product view and portfolio view (a neobroker moving onto ABN AMRO group platforms), linked, with synthetic evidence |
 
 ## Build
 
@@ -121,14 +122,15 @@ Records that point at nothing are listed as unmapped.
 It reports a product brick with no link as a warning. `--strict` treats warnings as
 errors.
 
-## Odido evidence is synthetic
+## The evidence is synthetic
 
-`tools/synthetic-evidence/generate_odido_evidence.py` generates the Odido evidence:
+Each atlas has its own generator in `tools/synthetic-evidence/`:
+`generate_odido_evidence.py` and `generate_bux_evidence.py`. Each generator:
 
-- It reads the portfolio view's sources from `../ea-examples` and the links from
+- reads the portfolio view's sources from `../ea-examples` and the links from
   `links.json`.
-- It uses a fixed seed, so it produces the same numbers on every run.
-- It plants a few contradictions on purpose, so every check has an example.
+- uses a fixed seed, so it produces the same numbers on every run.
+- plants a few contradictions on purpose, so every check has an example.
 
-Rerun it after changing the Odido applications or links. Every number it produces is
+Rerun the generator after changing that organisation's applications or links. Every number it produces is
 invented.

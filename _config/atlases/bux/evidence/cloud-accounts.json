@@ -1,0 +1,1442 @@
+{
+  "config": {
+    "generated_at": "2026-12-15T06:00:00Z",
+    "source": "synthetic: AWS Cost Explorer export by linked account",
+    "synthetic": true,
+    "note": "Synthetic evidence invented for the illustrative BUX architecture.",
+    "summary": {
+      "accounts": 40,
+      "latest_month": "2026-11"
+    }
+  },
+  "fragments": [
+    {
+      "id": "aws/bux-bux-app",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-bux-app",
+      "description": "AWS account for BUX App (iOS & Android) (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 21360.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -3.3,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-bux-app",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-client-bff",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-client-bff",
+      "description": "AWS account for Client API Gateway & BFF (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 7040.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 0.7,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-client-bff",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-website",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-website",
+      "description": "AWS account for bux.com Website & Knowledge Pages (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 1980.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 3.0,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-website",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-onboarding",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-onboarding",
+      "description": "AWS account for Onboarding Service (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 3750.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 3.3,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-onboarding",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-client-master",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-client-master",
+      "description": "AWS account for Client Master (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 5650.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 7.9,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-client-master",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-appropriateness",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-appropriateness",
+      "description": "AWS account for Appropriateness Test Engine (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2490.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 3.2,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-appropriateness",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-client-identity",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-client-identity",
+      "description": "AWS account for Client Identity Service (Keycloak) (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 4800.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -4.7,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-client-identity",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-instrument-master",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-instrument-master",
+      "description": "AWS account for Instrument Master (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 850.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 5.2,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-instrument-master",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-plan-engine",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-plan-engine",
+      "description": "AWS account for Investment Plan Engine (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 4800.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -3.5,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-plan-engine",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-oms",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-oms",
+      "description": "AWS account for Order Management System (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 3920.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 7.8,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-oms",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-execution-gateway",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-execution-gateway",
+      "description": "AWS account for Execution Gateway (FIX) (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 4220.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 4.6,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-execution-gateway",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-zero-order-batch",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-zero-order-batch",
+      "description": "AWS account for Zero Order Batch Scheduler (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2930.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 5.7,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-zero-order-batch",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-fractional-engine",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-fractional-engine",
+      "description": "AWS account for Fractional Allocation Engine (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2430.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -1.5,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-fractional-engine",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-cost-engine",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-cost-engine",
+      "description": "AWS account for Cost & Charges Engine (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2700.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 4.4,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-cost-engine",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-portfolio-service",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-portfolio-service",
+      "description": "AWS account for Portfolio & Performance Service (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 9630.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -4.5,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-portfolio-service",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-payments-hub",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-payments-hub",
+      "description": "AWS account for Payments Hub (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 7920.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 1.9,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-payments-hub",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-client-money-ledger",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-client-money-ledger",
+      "description": "AWS account for Client Money Ledger (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 3030.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -5.8,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-client-money-ledger",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-interest-engine",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-interest-engine",
+      "description": "AWS account for Interest Accrual Engine (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 1880.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 1.9,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-interest-engine",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-billing",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-billing",
+      "description": "AWS account for Subscription & Fee Billing (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2400.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 1.8,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-billing",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-subscription-legacy",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-subscription-legacy",
+      "description": "AWS account for Legacy Subscription Manager (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 1900.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 16.8,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-subscription-legacy",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-position-keeping",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-position-keeping",
+      "description": "AWS account for Position Keeping Service (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 9820.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -2.8,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-position-keeping",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-recon-legacy",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-recon-legacy",
+      "description": "AWS account for Reconciliation Scripts & Break Sheets (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2900.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -3.2,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-recon-legacy",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-corporate-actions",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-corporate-actions",
+      "description": "AWS account for Corporate Actions Processor (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2270.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 1.9,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-corporate-actions",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-sec-lending",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-sec-lending",
+      "description": "AWS account for Securities Lending Service (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 850.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -5.5,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-sec-lending",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-transfer-desk",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-transfer-desk",
+      "description": "AWS account for Portfolio Transfer Desk (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 780.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 6.6,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-transfer-desk",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-tax-engine",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-tax-engine",
+      "description": "AWS account for Tax Withholding & Statements Engine (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 8380.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 1.2,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-tax-engine",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-crypto-ledger",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-crypto-ledger",
+      "description": "AWS account for Crypto Wallet Ledger (run-off) (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2830.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 12.5,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-crypto-ledger",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-ops-workbench",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-ops-workbench",
+      "description": "AWS account for Client Operations Workbench (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 1820.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 6.7,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-ops-workbench",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-notification-service",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-notification-service",
+      "description": "AWS account for Notification Service (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2970.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 2.4,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-notification-service",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-records-archive",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-records-archive",
+      "description": "AWS account for Regulatory Records Archive (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2380.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -4.5,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-records-archive",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-legacy-dwh",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-legacy-dwh",
+      "description": "AWS account for Legacy Reporting Warehouse (Redshift) (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 950.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 6.9,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-legacy-dwh",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-dev-platform",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-dev-platform",
+      "description": "AWS account for Developer Platform (prod and non-prod).",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 9960.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 4.3,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-dev-platform",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-people-analytics",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-people-analytics",
+      "description": "Head-count dashboards fed from HR Suite exports.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2860,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 5.1,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-hr-suite",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-clearing-sftp-bridge",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-clearing-sftp-bridge",
+      "description": "File bridge between BUX services and the group clearing platform.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 4420,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 9.3,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost"
+      ],
+      "subjects": [
+        "portfolio:app-clearing-platform",
+        "portfolio:tech-aws"
+      ]
+    },
+    {
+      "id": "aws/bux-sandbox-quant",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-sandbox-quant",
+      "description": "No owner tag; not linked to any modelled application or product.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 3940,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -2.6,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost",
+        "untagged"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "aws/bux-hackathon-2026",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-hackathon-2026",
+      "description": "No owner tag; not linked to any modelled application or product.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 760,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -3.0,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost",
+        "untagged"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "aws/bux-zero-legacy-exports",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-zero-legacy-exports",
+      "description": "No owner tag; not linked to any modelled application or product.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 1520,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 4.8,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost",
+        "untagged"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "aws/marketing-landing-pages",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "marketing-landing-pages",
+      "description": "No owner tag; not linked to any modelled application or product.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 1180,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 10.3,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost",
+        "untagged"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "aws/bux-genai-poc",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "bux-genai-poc",
+      "description": "No owner tag; not linked to any modelled application or product.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 2730,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": -1.9,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost",
+        "untagged"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "aws/crypto-ops-tools",
+      "type": "aws-account-cost",
+      "icon": "evidence-aws.png",
+      "title": "crypto-ops-tools",
+      "description": "No owner tag; not linked to any modelled application or product.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly cost",
+          "value": 640,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "costTrend3m",
+          "label": "cost trend 3 months",
+          "value": 7.1,
+          "unit": "%"
+        },
+        {
+          "key": "latestMonth",
+          "label": "latest month",
+          "value": "2026-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "aws",
+        "account-cost",
+        "untagged"
+      ],
+      "subjects": []
+    }
+  ]
+}

@@ -1,0 +1,2557 @@
+{
+  "config": {
+    "generated_at": "2026-12-15T06:00:00Z",
+    "source": "synthetic: source-code analysis of the GitHub organisation",
+    "synthetic": true,
+    "note": "Synthetic evidence invented for the illustrative BUX architecture.",
+    "summary": {
+      "repositories": 50
+    }
+  },
+  "fragments": [
+    {
+      "id": "repo/bux-app",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "bux-app",
+      "description": "Source repository of BUX App (iOS & Android).",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Swift / Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 68.4,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 125,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 11
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-15"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-investing-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-bux-app",
+        "portfolio:tech-mobile-native",
+        "portfolio:org-investing-team"
+      ]
+    },
+    {
+      "id": "repo/bux-app-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "bux-app-api",
+      "description": "Source repository of BUX App (iOS & Android).",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Swift / Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 232.6,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 235,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 18
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-investing-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-bux-app",
+        "portfolio:tech-mobile-native",
+        "portfolio:org-investing-team"
+      ]
+    },
+    {
+      "id": "repo/client-bff",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "client-bff",
+      "description": "Source repository of Client API Gateway & BFF.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "TypeScript"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 205.7,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 134,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 13
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-14"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-platform"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-client-bff",
+        "portfolio:tech-nodejs",
+        "portfolio:org-platform"
+      ]
+    },
+    {
+      "id": "repo/client-bff-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "client-bff-api",
+      "description": "Source repository of Client API Gateway & BFF.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "TypeScript"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 72.5,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 171,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 24
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-platform"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-client-bff",
+        "portfolio:tech-nodejs",
+        "portfolio:org-platform"
+      ]
+    },
+    {
+      "id": "repo/onboarding",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "onboarding",
+      "description": "Source repository of Onboarding Service.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 108.7,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 152,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 16
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-investing-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-onboarding",
+        "portfolio:tech-kotlin",
+        "portfolio:org-investing-team",
+        "product:brick/onbd"
+      ]
+    },
+    {
+      "id": "repo/onboarding-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "onboarding-api",
+      "description": "Source repository of Onboarding Service.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 75.3,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 130,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 18
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-14"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-investing-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-onboarding",
+        "portfolio:tech-kotlin",
+        "portfolio:org-investing-team",
+        "product:brick/onbd"
+      ]
+    },
+    {
+      "id": "repo/client-master",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "client-master",
+      "description": "Source repository of Client Master.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 23.2,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 220,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 36
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-investing-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-client-master",
+        "portfolio:tech-kotlin",
+        "portfolio:org-investing-team",
+        "product:brick/onbd"
+      ]
+    },
+    {
+      "id": "repo/appropriateness",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "appropriateness",
+      "description": "Source repository of Appropriateness Test Engine.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 144.1,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 6,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-11-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-risk-compliance"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-appropriateness",
+        "portfolio:tech-kotlin",
+        "portfolio:org-risk-compliance",
+        "product:brick/appr"
+      ]
+    },
+    {
+      "id": "repo/client-identity",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "client-identity",
+      "description": "Source repository of Client Identity Service (Keycloak).",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 89.5,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 9,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-11-14"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-platform"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-client-identity",
+        "portfolio:tech-keycloak",
+        "portfolio:org-platform",
+        "product:brick/iden"
+      ]
+    },
+    {
+      "id": "repo/instrument-master",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "instrument-master",
+      "description": "Source repository of Instrument Master.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 183.7,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 188,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 14
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-trading-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-instrument-master",
+        "portfolio:tech-kotlin",
+        "portfolio:org-trading-team",
+        "product:brick/inst",
+        "product:brick/disc"
+      ]
+    },
+    {
+      "id": "repo/plan-engine",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "plan-engine",
+      "description": "Source repository of Investment Plan Engine.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 27.2,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 105,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 8
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-investing-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-plan-engine",
+        "portfolio:tech-kotlin",
+        "portfolio:org-investing-team",
+        "product:brick/plan"
+      ]
+    },
+    {
+      "id": "repo/oms",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "oms",
+      "description": "Source repository of Order Management System.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 189.6,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 56,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 7
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-trading-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-oms",
+        "portfolio:tech-kotlin",
+        "portfolio:org-trading-team",
+        "product:brick/ordr"
+      ]
+    },
+    {
+      "id": "repo/execution-gateway",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "execution-gateway",
+      "description": "Source repository of Execution Gateway (FIX).",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 33.3,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 88,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 8
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-15"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-trading-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-execution-gateway",
+        "portfolio:tech-java8",
+        "portfolio:org-trading-team",
+        "product:brick/exec"
+      ]
+    },
+    {
+      "id": "repo/zero-order-batch",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "zero-order-batch",
+      "description": "Source repository of Zero Order Batch Scheduler.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 53.1,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 8,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-09"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-trading-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-zero-order-batch",
+        "portfolio:tech-java8",
+        "portfolio:org-trading-team",
+        "product:brick/ordr"
+      ]
+    },
+    {
+      "id": "repo/zero-order-batch-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "zero-order-batch-api",
+      "description": "Source repository of Zero Order Batch Scheduler.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 175.2,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 2,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-09-27"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-trading-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-zero-order-batch",
+        "portfolio:tech-java8",
+        "portfolio:org-trading-team",
+        "product:brick/ordr"
+      ]
+    },
+    {
+      "id": "repo/fractional-engine",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "fractional-engine",
+      "description": "Source repository of Fractional Allocation Engine.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 45.0,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 69,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 5
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-14"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-trading-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-fractional-engine",
+        "portfolio:tech-kotlin",
+        "portfolio:org-trading-team",
+        "product:brick/frac"
+      ]
+    },
+    {
+      "id": "repo/fractional-engine-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "fractional-engine-api",
+      "description": "Source repository of Fractional Allocation Engine.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 160.2,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 157,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 26
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-12"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-trading-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-fractional-engine",
+        "portfolio:tech-kotlin",
+        "portfolio:org-trading-team",
+        "product:brick/frac"
+      ]
+    },
+    {
+      "id": "repo/cost-engine",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "cost-engine",
+      "description": "Source repository of Cost & Charges Engine.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 204.2,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 118,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 19
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-trading-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-cost-engine",
+        "portfolio:tech-kotlin",
+        "portfolio:org-trading-team",
+        "product:brick/cost"
+      ]
+    },
+    {
+      "id": "repo/cost-engine-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "cost-engine-api",
+      "description": "Source repository of Cost & Charges Engine.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 70.0,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 113,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 8
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-trading-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-cost-engine",
+        "portfolio:tech-kotlin",
+        "portfolio:org-trading-team",
+        "product:brick/cost"
+      ]
+    },
+    {
+      "id": "repo/portfolio-service",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "portfolio-service",
+      "description": "Source repository of Portfolio & Performance Service.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 182.8,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 227,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 28
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-12"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-investing-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-portfolio-service",
+        "portfolio:tech-kotlin",
+        "portfolio:org-investing-team",
+        "product:brick/port"
+      ]
+    },
+    {
+      "id": "repo/portfolio-service-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "portfolio-service-api",
+      "description": "Source repository of Portfolio & Performance Service.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 202.4,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 174,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 14
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-12"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-investing-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-portfolio-service",
+        "portfolio:tech-kotlin",
+        "portfolio:org-investing-team",
+        "product:brick/port"
+      ]
+    },
+    {
+      "id": "repo/payments-hub",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "payments-hub",
+      "description": "Source repository of Payments Hub.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 151.8,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 162,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 23
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-money-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-payments-hub",
+        "portfolio:tech-kotlin",
+        "portfolio:org-money-team",
+        "product:brick/mony"
+      ]
+    },
+    {
+      "id": "repo/payments-hub-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "payments-hub-api",
+      "description": "Source repository of Payments Hub.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 195.4,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 108,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 13
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-money-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-payments-hub",
+        "portfolio:tech-kotlin",
+        "portfolio:org-money-team",
+        "product:brick/mony"
+      ]
+    },
+    {
+      "id": "repo/client-money-ledger",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "client-money-ledger",
+      "description": "Source repository of Client Money Ledger.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 122.4,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 61,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 5
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-money-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-client-money-ledger",
+        "portfolio:tech-java8",
+        "portfolio:org-money-team",
+        "product:brick/mony"
+      ]
+    },
+    {
+      "id": "repo/interest-engine",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "interest-engine",
+      "description": "Source repository of Interest Accrual Engine.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 26.2,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 207,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 17
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-14"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-money-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-interest-engine",
+        "portfolio:tech-kotlin",
+        "portfolio:org-money-team",
+        "product:brick/cint"
+      ]
+    },
+    {
+      "id": "repo/interest-engine-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "interest-engine-api",
+      "description": "Source repository of Interest Accrual Engine.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 225.9,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 144,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 11
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-12"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-money-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-interest-engine",
+        "portfolio:tech-kotlin",
+        "portfolio:org-money-team",
+        "product:brick/cint"
+      ]
+    },
+    {
+      "id": "repo/billing",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "billing",
+      "description": "Source repository of Subscription & Fee Billing.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 84.4,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 143,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 10
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-12"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-money-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-billing",
+        "portfolio:tech-kotlin",
+        "portfolio:org-money-team",
+        "product:brick/tier",
+        "product:brick/feeb"
+      ]
+    },
+    {
+      "id": "repo/billing-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "billing-api",
+      "description": "Source repository of Subscription & Fee Billing.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 214.4,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 224,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 24
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-money-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-billing",
+        "portfolio:tech-kotlin",
+        "portfolio:org-money-team",
+        "product:brick/tier",
+        "product:brick/feeb"
+      ]
+    },
+    {
+      "id": "repo/subscription-manager",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "subscription-manager",
+      "description": "Source repository of Legacy Subscription Manager.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 147.7,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 54,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 9
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-12"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-money-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-subscription-legacy",
+        "portfolio:tech-java8",
+        "portfolio:org-money-team",
+        "product:brick/tier"
+      ]
+    },
+    {
+      "id": "repo/position-keeping",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "position-keeping",
+      "description": "Source repository of Position Keeping Service.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 193.0,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 185,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 18
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-asset-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-position-keeping",
+        "portfolio:tech-kotlin",
+        "portfolio:org-asset-team",
+        "product:brick/port",
+        "product:brick/cust"
+      ]
+    },
+    {
+      "id": "repo/position-keeping-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "position-keeping-api",
+      "description": "Source repository of Position Keeping Service.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 84.2,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 198,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 15
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-asset-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-position-keeping",
+        "portfolio:tech-kotlin",
+        "portfolio:org-asset-team",
+        "product:brick/port",
+        "product:brick/cust"
+      ]
+    },
+    {
+      "id": "repo/recon-scripts",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "recon-scripts",
+      "description": "Source repository of Reconciliation Scripts & Break Sheets.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Python"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 186.8,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 72,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 10
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-investment-ops"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-recon-legacy",
+        "portfolio:tech-python",
+        "portfolio:org-investment-ops",
+        "product:brick/cust"
+      ]
+    },
+    {
+      "id": "repo/corporate-actions",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "corporate-actions",
+      "description": "Source repository of Corporate Actions Processor.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 99.3,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 14,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 2
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-10-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-asset-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-corporate-actions",
+        "portfolio:tech-java8",
+        "portfolio:org-asset-team",
+        "product:brick/corp"
+      ]
+    },
+    {
+      "id": "repo/sec-lending",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "sec-lending",
+      "description": "Source repository of Securities Lending Service.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 217.6,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 233,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 21
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-asset-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-sec-lending",
+        "portfolio:tech-kotlin",
+        "portfolio:org-asset-team",
+        "product:brick/lend"
+      ]
+    },
+    {
+      "id": "repo/transfer-desk",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "transfer-desk",
+      "description": "Source repository of Portfolio Transfer Desk.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "JavaScript"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 58.2,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 2,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-10-24"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-investment-ops"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-transfer-desk",
+        "portfolio:tech-retool",
+        "portfolio:org-investment-ops",
+        "product:brick/xfer"
+      ]
+    },
+    {
+      "id": "repo/tax-engine",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "tax-engine",
+      "description": "Source repository of Tax Withholding & Statements Engine.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 141.0,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 47,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 4
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-trading-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-tax-engine",
+        "portfolio:tech-java8",
+        "portfolio:org-trading-team",
+        "product:brick/taxr"
+      ]
+    },
+    {
+      "id": "repo/crypto-ledger",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "crypto-ledger",
+      "description": "Source repository of Crypto Wallet Ledger (run-off).",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 201.6,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 3,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-01"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-asset-team"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-crypto-ledger",
+        "portfolio:tech-java8",
+        "portfolio:org-asset-team"
+      ]
+    },
+    {
+      "id": "repo/ops-workbench",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "ops-workbench",
+      "description": "Source repository of Client Operations Workbench.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "JavaScript"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 187.6,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 93,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 13
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-14"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-platform"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-ops-workbench",
+        "portfolio:tech-retool",
+        "portfolio:org-platform",
+        "product:brick/supp"
+      ]
+    },
+    {
+      "id": "repo/notification-service",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "notification-service",
+      "description": "Source repository of Notification Service.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 49.3,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 238,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 21
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-commercial"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-notification-service",
+        "portfolio:tech-kotlin",
+        "portfolio:org-commercial",
+        "product:brick/comm"
+      ]
+    },
+    {
+      "id": "repo/notification-service-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "notification-service-api",
+      "description": "Source repository of Notification Service.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 199.1,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 148,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 10
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-commercial"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-notification-service",
+        "portfolio:tech-kotlin",
+        "portfolio:org-commercial",
+        "product:brick/comm"
+      ]
+    },
+    {
+      "id": "repo/records-archive",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "records-archive",
+      "description": "Source repository of Regulatory Records Archive.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 149.0,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 99,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 9
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-risk-compliance"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-records-archive",
+        "portfolio:tech-kotlin",
+        "portfolio:org-risk-compliance",
+        "product:brick/regr"
+      ]
+    },
+    {
+      "id": "repo/records-archive-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "records-archive-api",
+      "description": "Source repository of Regulatory Records Archive.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 125.9,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 60,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 7
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-risk-compliance"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-records-archive",
+        "portfolio:tech-kotlin",
+        "portfolio:org-risk-compliance",
+        "product:brick/regr"
+      ]
+    },
+    {
+      "id": "repo/data-platform",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "data-platform",
+      "description": "Source repository of Data Platform (Snowflake, modelled).",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Python"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 159.4,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 206,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 15
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-data"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-data-platform",
+        "portfolio:tech-python",
+        "portfolio:org-data"
+      ]
+    },
+    {
+      "id": "repo/legacy-dwh",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "legacy-dwh",
+      "description": "Source repository of Legacy Reporting Warehouse (Redshift).",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Python"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 129.0,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 0
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-11-25"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "org-data"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "portfolio:app-legacy-dwh",
+        "portfolio:tech-python",
+        "portfolio:org-data"
+      ]
+    },
+    {
+      "id": "repo/bux-scripts",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "bux-scripts",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Python"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 14.1,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 26,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 3
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-06-06"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "repo/hackathon-2026-portfolio-coach",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "hackathon-2026-portfolio-coach",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Python"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 15.1,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 0
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-11-08"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "repo/zero-legacy-exports",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "zero-legacy-exports",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 26.6,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-08-06"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "repo/marketing-landing-pages",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "marketing-landing-pages",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Python"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 5.8,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 15,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-06-25"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "repo/genai-poc-support-replies",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "genai-poc-support-replies",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 1.3,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 39,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 4
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-10-11"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "repo/crypto-ops-tools",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "crypto-ops-tools",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Python"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 7.5,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 2,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-10-21"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    }
+  ]
+}

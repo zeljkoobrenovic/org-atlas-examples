@@ -1,0 +1,454 @@
+{
+  "config": {
+    "generated_at": "2026-12-15T06:00:00Z",
+    "source": "synthetic: procurement contract register and SSO usage logs",
+    "synthetic": true,
+    "note": "Synthetic evidence invented for the illustrative BUX architecture.",
+    "summary": {
+      "subscriptions": 14
+    }
+  },
+  "fragments": [
+    {
+      "id": "saas/idv",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Identity Verification (Onfido, modelled)",
+      "description": "Onfido (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 89620.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-idv"
+      ]
+    },
+    {
+      "id": "saas/screening",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Sanctions & PEP Screening (ComplyAdvantage, modelled)",
+      "description": "ComplyAdvantage (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 15630.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-screening"
+      ]
+    },
+    {
+      "id": "saas/market-data",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Market Data Feed (LSEG, modelled)",
+      "description": "LSEG (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 241380.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 45
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 26
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-market-data"
+      ]
+    },
+    {
+      "id": "saas/psp",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Payment Service Provider (Adyen, modelled)",
+      "description": "Adyen (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 89050.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-psp"
+      ]
+    },
+    {
+      "id": "saas/support-desk",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Support Desk & Help Centre (Freshdesk, modelled)",
+      "description": "Freshworks (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 49640.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 180
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 164
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-support-desk"
+      ]
+    },
+    {
+      "id": "saas/engagement",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Customer Engagement (Braze, modelled)",
+      "description": "Braze (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 208960.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-engagement"
+      ]
+    },
+    {
+      "id": "saas/transaction-monitoring",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Transaction Monitoring (Hawk AI, modelled)",
+      "description": "Hawk AI (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 61300.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-transaction-monitoring"
+      ]
+    },
+    {
+      "id": "saas/mifir-reporting",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "MiFIR Transaction Reporting (ARM, modelled)",
+      "description": "ARM provider (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 51230.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-mifir-reporting"
+      ]
+    },
+    {
+      "id": "saas/grc",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "GRC & Third-Party Register (modelled)",
+      "description": "GRC vendor (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 53780.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 40
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 17
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-grc"
+      ]
+    },
+    {
+      "id": "saas/finance-erp",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Finance Package (Exact Online, modelled)",
+      "description": "Exact (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 21170.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 25
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 22
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-finance-erp"
+      ]
+    },
+    {
+      "id": "saas/hr-suite",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "HR Suite (Personio, modelled)",
+      "description": "Personio (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 44070.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 290
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 276
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-hr-suite"
+      ]
+    },
+    {
+      "id": "saas/workplace",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Workplace Suite (Google Workspace & Slack, modelled)",
+      "description": "Google / Salesforce (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 37710.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 320
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 301
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-workplace"
+      ]
+    },
+    {
+      "id": "saas/security-monitoring",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Security Monitoring (Datadog Cloud SIEM, modelled)",
+      "description": "Datadog (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 51560.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "pricing",
+          "label": "pricing model",
+          "value": "consumption"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-security-monitoring"
+      ]
+    },
+    {
+      "id": "saas/workforce-iam",
+      "type": "saas-subscription",
+      "icon": "evidence-saas.png",
+      "title": "Workforce Identity (Okta, modelled)",
+      "description": "Okta (modelled) subscription.",
+      "facts": [
+        {
+          "key": "annualCost",
+          "label": "annual subscription",
+          "value": 25510.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "seats",
+          "label": "licensed seats",
+          "value": 320
+        },
+        {
+          "key": "activeUsers90d",
+          "label": "active users (90 days)",
+          "value": 309
+        }
+      ],
+      "links": [],
+      "tags": [
+        "saas",
+        "licence"
+      ],
+      "subjects": [
+        "portfolio:app-workforce-iam"
+      ]
+    }
+  ]
+}

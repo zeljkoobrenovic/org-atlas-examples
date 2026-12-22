@@ -22,8 +22,9 @@ Use namespaced references in links and evidence:
 
 Keep people data aggregated to organization units.
 
-The Odido evidence is synthetic. Regenerate it with
-`tools/synthetic-evidence/generate_odido_evidence.py`; never present it as real.
+All evidence is synthetic. Regenerate it with the atlas's generator in
+`tools/synthetic-evidence/` (`generate_odido_evidence.py`, `generate_bux_evidence.py`);
+never present it as real.
 
 The code in `_toolkit/` uses the Python standard library only:
 - `atlas_model.py` loads an atlas and runs the checks.

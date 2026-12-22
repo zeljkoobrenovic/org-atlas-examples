@@ -1,0 +1,16 @@
+{
+  "name": "BUX",
+  "title": "BUX organisation atlas",
+  "description": "One neobroker seen two ways: product-centric (investors, tiers, plans and the bricks they are built from) and portfolio-centric (capabilities, applications, standards and the move onto ABN AMRO group platforms), joined by explicit links and checked against evidence.",
+  "disclaimer": "Illustrative. Both views are independent models of BUX built from public sources and invention; the links are judgment calls; every evidence number (cost, commits, incidents, licences, head count) is synthetic. Nothing here describes BUX's or ABN AMRO's actual organisation, systems or plans.",
+  "views": {
+    "product": {
+      "project": "../productscape-examples",
+      "domain": "other/bux"
+    },
+    "portfolio": {
+      "project": "../ea-examples",
+      "architecture": "financial-services/bux"
+    }
+  }
+}
