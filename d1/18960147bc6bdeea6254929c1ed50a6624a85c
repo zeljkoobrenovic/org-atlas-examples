@@ -1,0 +1,54 @@
+tools/synthetic-evidence/generate_bux_evidence.py
+  s_27f68ae2964432::t_e3978235e7b8d0 1-256
+_config/atlases/bux/links.json
+  s_27f68ae2964432::t_14066a4a76d53c 1-619
+_config/atlases/bux/atlas.json
+  s_27f68ae2964432::t_14066a4a76d53c 1-16
+docs/index.html
+  s_27f68ae2964432::t_318f6d80179546 108
+docs/bux/portfolio/index.html
+  s_27f68ae2964432::t_318f6d80179546 1-245
+_config/atlases/bux/evidence/organization.json
+  s_27f68ae2964432::t_318f6d80179546 1-625
+docs/bux/product/index.html
+  s_27f68ae2964432::t_318f6d80179546 1-245
+_config/atlases/bux/evidence/saas-subscriptions.json
+  s_27f68ae2964432::t_318f6d80179546 1-454
+_config/atlases/bux/evidence/group-recharges.json
+  s_27f68ae2964432::t_318f6d80179546 1-99
+docs/bux/index.html
+  s_27f68ae2964432::t_318f6d80179546 1-365
+docs/bux/links/index.html
+  s_27f68ae2964432::t_318f6d80179546 1-453
+README.md
+  s_27f68ae2964432::t_9270c1001ed6a0 23,125,127-128,135
+  s_27f68ae2964432::t_83fc485002cdee 130,132-133
+_config/atlases/bux/evidence/cloud-accounts.json
+  s_27f68ae2964432::t_318f6d80179546 1-1442
+_config/atlases/bux/evidence/incidents.json
+  s_27f68ae2964432::t_318f6d80179546 1-1305
+_config/atlases/bux/evidence/source-code.json
+  s_27f68ae2964432::t_318f6d80179546 1-2557
+docs/bux/atlas.js
+  s_27f68ae2964432::t_318f6d80179546 1-2
+AGENTS.md
+  s_27f68ae2964432::t_9270c1001ed6a0 25-27
+docs/bux/evidence/index.html
+  s_27f68ae2964432::t_318f6d80179546 1-372
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d118960147bc6bdeea6254929c1ed50a6624a85c",
+  "prompts": {},
+  "sessions": {
+    "s_27f68ae2964432": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f2e474cc-5295-48c4-bf9d-2b3788009081",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zeljko Obrenovic <zeljkoobrenovic@yahoo.com>"
+    }
+  }
+}
